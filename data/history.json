@@ -65615,7 +65615,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -65634,7 +65634,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -65653,7 +65653,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -65672,7 +65672,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -65691,7 +65691,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -65710,26 +65710,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "ES",
-    "currency": "EUR",
-    "operator": "365Rider",
-    "code": "WS25WASP101",
-    "model": "Women's Aspire Wetsuit",
-    "pvp": 689,
-    "price": 509.86,
-    "disc_imp": 179.14,
-    "disc_pct": 26.0,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.365rider.com/natacion/18946-neopreno-zone3-aspire-negro-rosa-mujer.html",
-    "audit_status": "VALID",
-    "evidence": "JSON-LD price [EUR | Mercat ES] (509.86 €) · Producte: 'Neopreno Zone3 Aspire Negro Rosa Mujer' · [Nota cupó: detectat codi promocional 'BLACK8' a la web sense preu final descomptat explícit]"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -65748,7 +65729,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -65767,26 +65748,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "ES",
-    "currency": "EUR",
-    "operator": "Alltricks",
-    "code": "WS21WADV101",
-    "model": "Women's Advance Wetsuit",
-    "pvp": 369,
-    "price": 229.99,
-    "disc_imp": 139.01,
-    "disc_pct": 37.7,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.alltricks.es/F-46286-combinaisons-_-maillots-de-bain/P-2754766-traje_de_neopreno_zone3_advance_para_triatlon_de_mujer_negro_azul",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] JSON-LD highPrice [EUR | Mercat ES] (229.99 €) · Producte: 'Traje de neopreno Zone3 Advance para tri' · [Opció C: variant Ex-Rental (19.48 €) descartada; llegit preu d'unitat nova]"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -65805,7 +65767,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -65824,7 +65786,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -65843,7 +65805,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -65862,7 +65824,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -65881,7 +65843,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -65900,7 +65862,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -65919,7 +65881,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -65938,7 +65900,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -65957,7 +65919,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -65976,7 +65938,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -65995,7 +65957,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -66014,7 +65976,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -66033,7 +65995,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -66066,7 +66028,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-advance",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (242.95 €) · 'Traje de neopreno Zone3 Advance negro gr'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (242.95 €) · 'Traje de neopreno Zone3 Advance negro gr'",
+    "intraday_higher_price": 279.95,
+    "audit_note": "Mantingut preu mínim diari (242.95); lectura posterior a 2026-11-30-PM: 279.95"
   },
   {
     "timestamp": "2026-11-30",
@@ -66085,7 +66049,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-agile",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (180.95 €) · 'Traje de neopreno Zone3 Agile negro gris'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (180.95 €) · 'Traje de neopreno Zone3 Agile negro gris'",
+    "intraday_higher_price": 189.95,
+    "audit_note": "Mantingut preu mínim diari (180.95); lectura posterior a 2026-11-30-PM: 189.95"
   },
   {
     "timestamp": "2026-11-30",
@@ -66104,7 +66070,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-advance-mujer",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (299.95 €) · 'Traje de neopreno Zone3 Advance negro gr'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (299.95 €) · 'Traje de neopreno Zone3 Advance negro gr'",
+    "intraday_higher_price": 309.0,
+    "audit_note": "Mantingut preu mínim diari (299.95); lectura posterior a 2026-11-30-PM: 309.00"
   },
   {
     "timestamp": "2026-11-30",
@@ -66123,7 +66091,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-agile-mujer",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (214.95 €) · 'Traje de neopreno Zone3 Agile negro rosa'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (214.95 €) · 'Traje de neopreno Zone3 Agile negro rosa'",
+    "intraday_higher_price": 221.95,
+    "audit_note": "Mantingut preu mínim diari (214.95); lectura posterior a 2026-11-30-PM: 221.95"
   },
   {
     "timestamp": "2026-11-30",
@@ -66142,12 +66112,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-vanquish-x",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (605.00 €) · 'Traje neopreno Zone3 Vanquish-X negro na'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (605.00 €) · 'Traje neopreno Zone3 Vanquish-X negro na'",
+    "intraday_higher_price": 607.0,
+    "audit_note": "Mantingut preu mínim diari (605.00); lectura posterior a 2026-11-30-PM: 607.00"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -66180,12 +66152,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-terraprene-vision",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (419.00 €) · 'Traje de neopreno Zone3 Terraprene Visio'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (419.00 €) · 'Traje de neopreno Zone3 Terraprene Visio'",
+    "intraday_higher_price": 432.0,
+    "audit_note": "Mantingut preu mínim diari (419.00); lectura posterior a 2026-11-30-PM: 432.00"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -66218,26 +66192,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-active-flex",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (184.95 €) · 'Traje neopreno Zone3 Active-Flex negro n'"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "ES",
-    "currency": "EUR",
-    "operator": "Deporvillage",
-    "code": "WS25MASP101",
-    "model": "Men's Aspire Wetsuit",
-    "pvp": 689,
-    "price": 533.0,
-    "disc_imp": 156.0,
-    "disc_pct": 22.6,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.deporvillage.com/traje-neopreno-zone3-aspire-2",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (533.00 €) · 'Traje neopreno Zone3 Aspire negro amaril'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (184.95 €) · 'Traje neopreno Zone3 Active-Flex negro n'",
+    "intraday_higher_price": 190.95,
+    "audit_note": "Mantingut preu mínim diari (184.95); lectura posterior a 2026-11-30-PM: 190.95"
   },
   {
     "timestamp": "2026-11-30",
@@ -66256,12 +66213,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-versa-swimrun",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (231.95 €) · 'Traje neopreno Zone3 Versa Swimrun negro'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (231.95 €) · 'Traje neopreno Zone3 Versa Swimrun negro'",
+    "intraday_higher_price": 238.95,
+    "audit_note": "Mantingut preu mínim diari (231.95); lectura posterior a 2026-11-30-PM: 238.95"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -66294,12 +66253,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-aspire-mujer-2",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (497.00 €) · 'Traje neopreno Zone3 Aspire negro rosa m'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (497.00 €) · 'Traje neopreno Zone3 Aspire negro rosa m'",
+    "intraday_higher_price": 537.0,
+    "audit_note": "Mantingut preu mínim diari (497.00); lectura posterior a 2026-11-30-PM: 537.00"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -66318,7 +66279,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -66337,7 +66298,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -66356,7 +66317,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -66375,7 +66336,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -66394,7 +66355,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -66413,7 +66374,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -66432,7 +66393,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -66451,7 +66412,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -66470,7 +66431,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -66489,7 +66450,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -66508,7 +66469,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -66527,7 +66488,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66565,7 +66526,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66586,7 +66547,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66605,7 +66566,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66642,12 +66603,14 @@
     "audit_status": "VALID",
     "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (662.49 €) · 'ZONE3 Traje de neopreno de manga larga p' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
     "previous_price": 670.99,
-    "previous_date": "2026-11-29"
+    "previous_date": "2026-11-29",
+    "intraday_higher_price": 670.99,
+    "audit_note": "Mantingut preu mínim diari (662.49); lectura posterior a 2026-11-30-PM: 670.99"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66666,7 +66629,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66687,7 +66650,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66708,28 +66671,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "ES",
-    "currency": "EUR",
-    "operator": "Trade Inn",
-    "code": "WS25MASP101",
-    "model": "Men's Aspire Wetsuit",
-    "pvp": 689,
-    "price": 541.49,
-    "disc_imp": 147.51,
-    "disc_pct": 21.4,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.tradeinn.com/swiminn/es/zone3-traje-de-neopreno-de-manga-larga-aspire/141564545/p?country=es",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (541.49 €) · 'ZONE3 Traje de neopreno de manga larga A' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
-    "previous_price": 534.99,
-    "previous_date": "2026-11-29"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66750,7 +66692,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66783,12 +66725,14 @@
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/es/zone3-traje-de-neopreno-sin-mangas-ascend/142771415/p?country=es",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (157.49 €) · 'ZONE3 Traje de neopreno sin mangas Ascen' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (157.49 €) · 'ZONE3 Traje de neopreno sin mangas Ascen' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
+    "intraday_higher_price": 158.99,
+    "audit_note": "Mantingut preu mínim diari (157.49); lectura posterior a 2026-11-30-PM: 158.99"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -66807,7 +66751,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66826,7 +66770,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66845,7 +66789,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66864,7 +66808,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66883,7 +66827,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66902,7 +66846,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66921,7 +66865,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66954,12 +66898,14 @@
     "is_from": false,
     "url": "https://www.triathlon24.nl/zone3-aspire-fullsleeve-wetsuit-heren/",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (429.95 €) · 'Zone3 Aspire fullsleeve wetsuit heren'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (429.95 €) · 'Zone3 Aspire fullsleeve wetsuit heren'",
+    "intraday_higher_price": 499.95,
+    "audit_note": "Mantingut preu mínim diari (429.95); lectura posterior a 2026-11-30-PM: 499.95"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -66978,7 +66924,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -67011,12 +66957,14 @@
     "is_from": false,
     "url": "https://www.wetsuitoutlet.es/en-es/2026-zone3-mens-advance-swim-wetsuit-ws21madv-black-blue-p-38382.html",
     "audit_status": "VALID",
-    "evidence": "Preu amb codi 'ZONE3' mostrat a la fitxa [EUR | Mercat ES] (184.99 €) · [🎟️ Codi 'ZONE3' aplicat · Preu base sense codi: 259.95 €]"
+    "evidence": "Preu amb codi 'ZONE3' mostrat a la fitxa [EUR | Mercat ES] (184.99 €) · [🎟️ Codi 'ZONE3' aplicat · Preu base sense codi: 259.95 €]",
+    "intraday_higher_price": 220.96,
+    "audit_note": "Mantingut preu mínim diari (184.99); lectura posterior a 2026-11-30-PM: 220.96"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67035,7 +66983,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67054,7 +67002,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67073,7 +67021,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67092,7 +67040,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67111,26 +67059,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "ES",
-    "currency": "EUR",
-    "operator": "Wetsuit Outlet",
-    "code": "WS25MACTF101",
-    "model": "Men's Active-Flex Wetsuit",
-    "pvp": 229,
-    "price": 184.99,
-    "disc_imp": 44.01,
-    "disc_pct": 19.2,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.wetsuitoutlet.es/en-es/2026-zone3-mens-active-flex-swim-wetsuit-ws25mactf101-black-orange-p-52492.html",
-    "audit_status": "VALID",
-    "evidence": "Preu amb codi 'ZONE3' mostrat a la fitxa [EUR | Mercat ES] (184.99 €) · [🎟️ Codi 'ZONE3' aplicat · Preu base sense codi: 194.99 €]"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67149,7 +67078,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67168,7 +67097,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67187,7 +67116,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -67220,7 +67149,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-advance-wetsuit-black-grey-blue",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (223.38 £) · 'Zone3 Advance Wetsuit Black Grey Blue'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (223.38 £) · 'Zone3 Advance Wetsuit Black Grey Blue'",
+    "intraday_higher_price": 254.38,
+    "audit_note": "Mantingut preu mínim diari (223.38); lectura posterior a 2026-11-30-PM: 254.38"
   },
   {
     "timestamp": "2026-11-30",
@@ -67239,7 +67170,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-agile-wetsuit-black-grey",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (166.48 £) · 'Zone3 Agile wetsuit black grey'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (166.48 £) · 'Zone3 Agile wetsuit black grey'",
+    "intraday_higher_price": 174.01,
+    "audit_note": "Mantingut preu mínim diari (166.48); lectura posterior a 2026-11-30-PM: 174.01"
   },
   {
     "timestamp": "2026-11-30",
@@ -67258,7 +67191,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-agile-wetsuit-black-pink-women",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (194.93 £) · 'Zone3 Agile Wetsuit Black Pink Women'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (194.93 £) · 'Zone3 Agile Wetsuit Black Pink Women'",
+    "intraday_higher_price": 200.79,
+    "audit_note": "Mantingut preu mínim diari (194.93); lectura posterior a 2026-11-30-PM: 200.79"
   },
   {
     "timestamp": "2026-11-30",
@@ -67277,12 +67212,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-vanquish-x-wetsuit-black-orange",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (553.95 £) · 'Zone3 Vanquish-X Wetsuit Black Orange'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (553.95 £) · 'Zone3 Vanquish-X Wetsuit Black Orange'",
+    "intraday_higher_price": 555.62,
+    "audit_note": "Mantingut preu mínim diari (553.95); lectura posterior a 2026-11-30-PM: 555.62"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -67315,12 +67252,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-terraprene-vision-wetsuit-black-green",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (379.90 £) · 'Zone3 Terraprene Vision Wetsuit Black Gr'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (379.90 £) · 'Zone3 Terraprene Vision Wetsuit Black Gr'",
+    "intraday_higher_price": 390.78,
+    "audit_note": "Mantingut preu mínim diari (379.90); lectura posterior a 2026-11-30-PM: 390.78"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -67353,26 +67292,9 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-active-flex-wetsuit-black-orange",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (167.31 £) · 'Zone3 Active-Flex Wetsuit black orange'"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "UK",
-    "currency": "GBP",
-    "operator": "Deporvillage",
-    "code": "WS25MASP101",
-    "model": "Men's Aspire Wetsuit",
-    "pvp": 549,
-    "price": 483.66,
-    "disc_imp": 65.34,
-    "disc_pct": 11.9,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.deporvillage.co.uk/zone3-aspire-wetsuit-black-yellow",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (483.66 £) · 'Zone3 Aspire Wetsuit black yellow'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (167.31 £) · 'Zone3 Active-Flex Wetsuit black orange'",
+    "intraday_higher_price": 172.34,
+    "audit_note": "Mantingut preu mínim diari (167.31); lectura posterior a 2026-11-30-PM: 172.34"
   },
   {
     "timestamp": "2026-11-30",
@@ -67391,12 +67313,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-versa-swimrun-wetsuit-black-orange-102335",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (209.99 £) · 'Zone3 Versa Swimrun Wetsuit Black Orange'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (209.99 £) · 'Zone3 Versa Swimrun Wetsuit Black Orange'",
+    "intraday_higher_price": 216.0,
+    "audit_note": "Mantingut preu mínim diari (209.99); lectura posterior a 2026-11-30-PM: 216.00"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -67429,12 +67353,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-aspire-wetsuit-black-pink-women",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (439.31 £) · 'Zone3 Aspire Wetsuit black pink Women'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (439.31 £) · 'Zone3 Aspire Wetsuit black pink Women'",
+    "intraday_higher_price": 487.84,
+    "audit_note": "Mantingut preu mínim diari (439.31); lectura posterior a 2026-11-30-PM: 487.84"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -67453,7 +67379,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67472,7 +67398,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67491,7 +67417,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67510,7 +67436,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67529,7 +67455,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67548,7 +67474,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67567,7 +67493,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67586,7 +67512,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67605,7 +67531,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67624,7 +67550,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67643,7 +67569,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67662,7 +67588,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67681,7 +67607,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67700,7 +67626,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67719,7 +67645,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67738,7 +67664,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -67757,7 +67683,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -67776,7 +67702,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -67795,7 +67721,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -67814,7 +67740,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -67833,7 +67759,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -67852,7 +67778,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -67871,7 +67797,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -67890,7 +67816,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -67909,7 +67835,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -67928,7 +67854,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -67947,7 +67873,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -67966,7 +67892,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -67985,7 +67911,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68004,7 +67930,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68023,7 +67949,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68042,7 +67968,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68061,7 +67987,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68080,7 +68006,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68099,7 +68025,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68118,7 +68044,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -68137,7 +68063,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -68156,7 +68082,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -68175,7 +68101,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -68194,7 +68120,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -68213,7 +68139,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -68246,52 +68172,14 @@
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-agile-long-sleeve-neoprene-wetsuit/137937162/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (183.49 £) · 'ZONE3 Agile long sleeve neoprene wetsuit' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (183.49 £) · 'ZONE3 Agile long sleeve neoprene wetsuit' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
+    "intraday_higher_price": 183.99,
+    "audit_note": "Mantingut preu mínim diari (183.49); lectura posterior a 2026-11-30-PM: 183.99"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "UK",
-    "currency": "GBP",
-    "operator": "Trade Inn",
-    "code": "WS21WADV101",
-    "model": "Women's Advance Wetsuit",
-    "pvp": 299,
-    "price": 242.99,
-    "disc_imp": 56.01,
-    "disc_pct": 18.7,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.tradeinn.com/swiminn/en/zone3-advance-woman-long-sleeve-neoprene-wetsuit/137937161/p?country=uk",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (242.99 £) · 'ZONE3 Advance woman long sleeve neoprene' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
-    "previous_price": 239.99,
-    "previous_date": "2026-11-29"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "UK",
-    "currency": "GBP",
-    "operator": "Trade Inn",
-    "code": "WS21WAGI114",
-    "model": "Women's Agile Wetsuit",
-    "pvp": 219,
-    "price": 192.99,
-    "disc_imp": 26.01,
-    "disc_pct": 11.9,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.tradeinn.com/swiminn/en/zone3-agile-woman-long-sleeve-neoprene-wetsuit/137937163/p?country=uk",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (192.99 £) · 'ZONE3 Agile woman long sleeve neoprene w' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -68326,7 +68214,9 @@
     "audit_status": "VALID",
     "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (559.99 £) · 'ZONE3 Vanquish-X woman long sleeve neopr' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
     "previous_price": 567.49,
-    "previous_date": "2026-11-29"
+    "previous_date": "2026-11-29",
+    "intraday_higher_price": 567.99,
+    "audit_note": "Mantingut preu mínim diari (559.99); lectura posterior a 2026-11-30-PM: 567.99"
   },
   {
     "timestamp": "2026-11-30",
@@ -68345,31 +68235,14 @@
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-terraprene-vision-long-sleeve-neoprene-wetsuit/140374093/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (327.49 £) · 'ZONE3 Terraprene Vision long sleeve neop' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (327.49 £) · 'ZONE3 Terraprene Vision long sleeve neop' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
+    "intraday_higher_price": 327.99,
+    "audit_note": "Mantingut preu mínim diari (327.49); lectura posterior a 2026-11-30-PM: 327.99"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "UK",
-    "currency": "GBP",
-    "operator": "Trade Inn",
-    "code": "WS24WVIS101",
-    "model": "Women's Vision Wetsuit",
-    "pvp": 399,
-    "price": 327.49,
-    "disc_imp": 71.51,
-    "disc_pct": 17.9,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.tradeinn.com/swiminn/en/zone3-terraprene-vision-woman-long-sleeve-neoprene-wetsuit/140374092/p?country=uk",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (327.49 £) · 'ZONE3 Terraprene Vision woman long sleev' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -68394,27 +68267,6 @@
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
-    "code": "WS25MASP101",
-    "model": "Men's Aspire Wetsuit",
-    "pvp": 549,
-    "price": 463.49,
-    "disc_imp": 85.51,
-    "disc_pct": 15.6,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.tradeinn.com/swiminn/en/zone3-aspire-long-sleeve-neoprene-wetsuit/141564545/p?country=uk",
-    "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (463.49 £) · 'ZONE3 Aspire long sleeve neoprene wetsui' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
-    "previous_price": 446.0,
-    "previous_date": "2026-11-29"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "UK",
-    "currency": "GBP",
-    "operator": "Trade Inn",
     "code": "WS25WACTF101",
     "model": "Women's Active-Flex Wetsuit",
     "pvp": 189,
@@ -68427,7 +68279,9 @@
     "audit_status": "VALID",
     "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (172.49 £) · 'ZONE3 Active-Flex woman long sleeve neop' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
     "previous_price": 173.99,
-    "previous_date": "2026-11-29"
+    "previous_date": "2026-11-29",
+    "intraday_higher_price": 176.49,
+    "audit_note": "Mantingut preu mínim diari (172.49); lectura posterior a 2026-11-30-PM: 176.49"
   },
   {
     "timestamp": "2026-11-30",
@@ -68446,12 +68300,14 @@
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-aspire-woman-long-sleeve-neoprene-wetsuit/141564550/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (451.99 £) · 'ZONE3 Aspire woman long sleeve neoprene ' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (451.99 £) · 'ZONE3 Aspire woman long sleeve neoprene ' · [Nota cupó: detectat codi promocional 'BF15' a la web sense preu final descomptat explícit]",
+    "intraday_higher_price": 452.49,
+    "audit_note": "Mantingut preu mínim diari (451.99); lectura posterior a 2026-11-30-PM: 452.49"
   },
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -68470,7 +68326,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -68489,7 +68345,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68508,7 +68364,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68527,7 +68383,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68546,7 +68402,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68565,7 +68421,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68584,7 +68440,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68603,26 +68459,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
-    "country": "UK",
-    "currency": "GBP",
-    "operator": "Wetsuit Outlet",
-    "code": "WS25MACTF101",
-    "model": "Men's Active-Flex Wetsuit",
-    "pvp": 189,
-    "price": 135.96,
-    "disc_imp": 53.04,
-    "disc_pct": 28.1,
-    "out_of_stock": false,
-    "is_from": false,
-    "url": "https://www.wetsuitoutlet.co.uk/2026-zone3-mens-active-flex-swim-wetsuit-ws25mactf101-black-orange-p-52492.html",
-    "audit_status": "VALID",
-    "evidence": "Preu amb codi 'EXTRA15' mostrat a la fitxa [GBP | Mercat UK] (135.96 £) · [🎟️ Codi 'EXTRA15' aplicat · Preu base sense codi: 159.95 £]"
-  },
-  {
-    "timestamp": "2026-11-30",
-    "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68641,7 +68478,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68660,7 +68497,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68679,7 +68516,7 @@
   {
     "timestamp": "2026-11-30",
     "run_slot": "2026-11-30-AM",
-    "timestamp_iso": "2026-11-30T01:37:11+01:00",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -68694,5 +68531,280 @@
     "url": "https://www.wetsuitoutlet.co.uk/2026-zone3-womens-ascend-sleeveless-wetsuit-ws26wglisl101-black-grey-p-56136.html",
     "audit_status": "VALID",
     "evidence": "Preu amb codi 'EXTRA15' mostrat a la fitxa [GBP | Mercat UK] (131.71 £) · [🎟️ Codi 'EXTRA15' aplicat · Preu base sense codi: 154.95 £]"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "ES",
+    "currency": "EUR",
+    "operator": "365Rider",
+    "code": "WS25WASP101",
+    "model": "Women's Aspire Wetsuit",
+    "pvp": 689,
+    "price": 489.95,
+    "disc_imp": 199.05,
+    "disc_pct": 28.9,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.365rider.com/natacion/18946-neopreno-zone3-aspire-negro-rosa-mujer.html",
+    "audit_status": "VALID",
+    "evidence": "JSON-LD price [EUR | Mercat ES] (489.95 €) · Producte: 'Neopreno Zone3 Aspire Negro Rosa Mujer' · [Nota cupó: detectat codi promocional 'CYBER8' a la web sense preu final descomptat explícit]",
+    "intraday_higher_price": 509.86,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (489.95 vs lectura prèvia d'avui 509.86)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "ES",
+    "currency": "EUR",
+    "operator": "Alltricks",
+    "code": "WS21WADV101",
+    "model": "Women's Advance Wetsuit",
+    "pvp": 369,
+    "price": 228.99,
+    "disc_imp": 140.01,
+    "disc_pct": 37.9,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.alltricks.es/F-46286-combinaisons-_-maillots-de-bain/P-2754766-traje_de_neopreno_zone3_advance_para_triatlon_de_mujer_negro_azul",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (228.99 €) · 'Traje de neopreno Zone3 Advance para tri'",
+    "intraday_higher_price": 229.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (228.99 vs lectura prèvia d'avui 229.99)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "ES",
+    "currency": "EUR",
+    "operator": "Deporvillage",
+    "code": "WS25MASP101",
+    "model": "Men's Aspire Wetsuit",
+    "pvp": 689,
+    "price": 500.0,
+    "disc_imp": 189.0,
+    "disc_pct": 27.4,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.deporvillage.com/traje-neopreno-zone3-aspire-2",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (500.00 €) · 'Traje neopreno Zone3 Aspire negro amaril'",
+    "intraday_higher_price": 533.0,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (500.00 vs lectura prèvia d'avui 533.00)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "ES",
+    "currency": "EUR",
+    "operator": "Trade Inn",
+    "code": "WS25MASP101",
+    "model": "Men's Aspire Wetsuit",
+    "pvp": 689,
+    "price": 534.99,
+    "disc_imp": 154.01,
+    "disc_pct": 22.4,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.tradeinn.com/swiminn/es/zone3-traje-de-neopreno-de-manga-larga-aspire/141564545/p?country=es",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (534.99 €) · 'ZONE3 Traje de neopreno de manga larga A' · [Nota cupó: detectat codi promocional 'CM15' a la web sense preu final descomptat explícit]",
+    "previous_price": 534.99,
+    "previous_date": "2026-11-29",
+    "intraday_higher_price": 541.49,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (534.99 vs lectura prèvia d'avui 541.49)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "ES",
+    "currency": "EUR",
+    "operator": "Trade Inn",
+    "code": "WS25MSRV101",
+    "model": "Men's Versa Swimrun Wetsuit",
+    "pvp": 259,
+    "price": 135.99,
+    "disc_imp": 123.01,
+    "disc_pct": 47.5,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.tradeinn.com/swiminn/es/zone3-shorty-manga-larga-versa-swimrun/137937167/p?country=es",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (135.99 €) · 'ZONE3 Shorty manga larga Versa Swimrun'"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "ES",
+    "currency": "EUR",
+    "operator": "Wetsuit Outlet",
+    "code": "WS25MACTF101",
+    "model": "Men's Active-Flex Wetsuit",
+    "pvp": 229,
+    "price": 165.74,
+    "disc_imp": 63.26,
+    "disc_pct": 27.6,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.wetsuitoutlet.es/en-es/2026-zone3-mens-active-flex-swim-wetsuit-ws25mactf101-black-orange-p-52492.html",
+    "audit_status": "VALID",
+    "evidence": "Preu amb codi 'EXTRA15' mostrat a la fitxa [EUR | Mercat ES] (165.74 €) · [🎟️ Codi 'EXTRA15' aplicat · Preu base sense codi: 194.99 €]",
+    "intraday_higher_price": 184.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (165.74 vs lectura prèvia d'avui 184.99)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "UK",
+    "currency": "GBP",
+    "operator": "Deporvillage",
+    "code": "WS25MASP101",
+    "model": "Men's Aspire Wetsuit",
+    "pvp": 549,
+    "price": 456.05,
+    "disc_imp": 92.95,
+    "disc_pct": 16.9,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.deporvillage.co.uk/zone3-aspire-wetsuit-black-yellow",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (456.05 £) · 'Zone3 Aspire Wetsuit black yellow'",
+    "intraday_higher_price": 483.66,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (456.05 vs lectura prèvia d'avui 483.66)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "UK",
+    "currency": "GBP",
+    "operator": "ProSwimwear",
+    "code": "WS21WAGI114",
+    "model": "Women's Agile Wetsuit",
+    "pvp": 219,
+    "price": 192.99,
+    "disc_imp": 26.01,
+    "disc_pct": 11.9,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.proswimwear.co.uk/product/zone3-women-s-2021-agile-wetsuit/",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (192.99 £) · 'Zone3 Women’s Agile Wetsuit' · [Nota cupó: detectat codi promocional 'CLR50' a la web sense preu final descomptat explícit]"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "UK",
+    "currency": "GBP",
+    "operator": "Trade Inn",
+    "code": "WS21WADV101",
+    "model": "Women's Advance Wetsuit",
+    "pvp": 299,
+    "price": 239.99,
+    "disc_imp": 59.01,
+    "disc_pct": 19.7,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.tradeinn.com/swiminn/en/zone3-advance-woman-long-sleeve-neoprene-wetsuit/137937161/p?country=uk",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (239.99 £) · 'ZONE3 Advance woman long sleeve neoprene' · [Nota cupó: detectat codi promocional 'CM15' a la web sense preu final descomptat explícit]",
+    "previous_price": 239.99,
+    "previous_date": "2026-11-29",
+    "intraday_higher_price": 242.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (239.99 vs lectura prèvia d'avui 242.99)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "UK",
+    "currency": "GBP",
+    "operator": "Trade Inn",
+    "code": "WS21WAGI114",
+    "model": "Women's Agile Wetsuit",
+    "pvp": 219,
+    "price": 190.99,
+    "disc_imp": 28.01,
+    "disc_pct": 12.8,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.tradeinn.com/swiminn/en/zone3-agile-woman-long-sleeve-neoprene-wetsuit/137937163/p?country=uk",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (190.99 £) · 'ZONE3 Agile woman long sleeve neoprene w' · [Nota cupó: detectat codi promocional 'CM15' a la web sense preu final descomptat explícit]",
+    "intraday_higher_price": 192.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (190.99 vs lectura prèvia d'avui 192.99)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "UK",
+    "currency": "GBP",
+    "operator": "Trade Inn",
+    "code": "WS24WVIS101",
+    "model": "Women's Vision Wetsuit",
+    "pvp": 399,
+    "price": 323.99,
+    "disc_imp": 75.01,
+    "disc_pct": 18.8,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.tradeinn.com/swiminn/en/zone3-terraprene-vision-woman-long-sleeve-neoprene-wetsuit/140374092/p?country=uk",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (323.99 £) · 'ZONE3 Terraprene Vision woman long sleev' · [Nota cupó: detectat codi promocional 'CM15' a la web sense preu final descomptat explícit]",
+    "intraday_higher_price": 327.49,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (323.99 vs lectura prèvia d'avui 327.49)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "UK",
+    "currency": "GBP",
+    "operator": "Trade Inn",
+    "code": "WS25MASP101",
+    "model": "Men's Aspire Wetsuit",
+    "pvp": 549,
+    "price": 452.49,
+    "disc_imp": 96.51,
+    "disc_pct": 17.6,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.tradeinn.com/swiminn/en/zone3-aspire-long-sleeve-neoprene-wetsuit/141564545/p?country=uk",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (452.49 £) · 'ZONE3 Aspire long sleeve neoprene wetsui' · [Nota cupó: detectat codi promocional 'CM15' a la web sense preu final descomptat explícit]",
+    "previous_price": 446.0,
+    "previous_date": "2026-11-29",
+    "intraday_higher_price": 463.49,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (452.49 vs lectura prèvia d'avui 463.49)"
+  },
+  {
+    "timestamp": "2026-11-30",
+    "run_slot": "2026-11-30-PM",
+    "timestamp_iso": "2026-11-30T20:38:19+01:00",
+    "country": "UK",
+    "currency": "GBP",
+    "operator": "Wetsuit Outlet",
+    "code": "WS25MACTF101",
+    "model": "Men's Active-Flex Wetsuit",
+    "pvp": 189,
+    "price": 99.95,
+    "disc_imp": 89.05,
+    "disc_pct": 47.1,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.wetsuitoutlet.co.uk/2026-zone3-mens-active-flex-swim-wetsuit-ws25mactf101-black-orange-p-52492.html",
+    "audit_status": "VALID",
+    "evidence": "Preu amb codi 'ORCA' mostrat a la fitxa [GBP | Mercat UK] (99.95 £) · [🎟️ Codi 'ORCA' aplicat · Preu base sense codi: 159.95 £]",
+    "intraday_higher_price": 135.96,
+    "audit_note": "Preu mínim diari actualitzat a 2026-11-30-PM (99.95 vs lectura prèvia d'avui 135.96)"
   }
 ]
