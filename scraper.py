@@ -30,7 +30,11 @@ MAX_TOTAL_RUNTIME_SEC = 2280  # 38-minute global safety cap (leaves 7-min buffer
 
 PERMANENT_EXCLUSIONS = {
     "UK-DEP-WS21WADV101": "Exclosa fitxa Advance Plus (model diferent de WS21WADV101 Advance estàndard)",
-    "UK-STA-WS25MSRV101": "Exclòs permanentment per configuració d'usuari (liquidació Start Fitness fora d'abast)"
+    "UK-STA-WS25MSRV101": "Exclòs permanentment per configuració d'usuari (liquidació Start Fitness fora d'abast)",
+    "ES-DEP-WS26MGLISL101": "No comercialitzat per Deporvillage (confirmat: Deporvillage no ven la gamma Ascend)",
+    "ES-DEP-WS26WGLISL101": "No comercialitzat per Deporvillage (confirmat: Deporvillage no ven la gamma Ascend)",
+    "UK-DEP-WS26MGLISL101": "No comercialitzat per Deporvillage (confirmat: Deporvillage no ven la gamma Ascend)",
+    "UK-DEP-WS26WGLISL101": "No comercialitzat per Deporvillage (confirmat: Deporvillage no ven la gamma Ascend)"
 }
 
 DOMAIN_LOCKS = {}
@@ -68,7 +72,7 @@ SECONDARY_OPERATORS = {
 
 def is_secondary_operator(country, operator):
     return (country, operator) in SECONDARY_OPERATORS
-MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v12.9): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
+MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.0): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
 CLEAN_NEW_MIN_RATIO = 0.50             # 1.0 - 0.50
 MIXED_EX_RENTAL_MIN_RATIO = 0.60       # Bloqueig estructural en fitxes amb selector mixt Ex-Rental (p. ex. < £420 a Vanquish-X)
 ZYTE_CONCURRENCY_SEM = None
@@ -89,7 +93,7 @@ def is_ex_rental_anomaly(country, operator, code, price_val, pvp_val=None):
     p = float(price_val)
     if country == "UK" and operator == "My Triathlon" and code in ("WS22MVAN101", "WS22WVAN101") and p < 420.0:
         return True
-    if country == "ES" and operator == "Deporvillage" and code in ("WS26MGLISL101", "WS26WGLISL101") and p < 110.0:
+    if operator == "Deporvillage" and code in ("WS26MGLISL101", "WS26WGLISL101"):
         return True
     return False
 
@@ -97,7 +101,7 @@ def is_valid_deporvillage_wetsuit_pdp(url, country):
     u_low = str(url or "").lower().strip()
     if not u_low or ":" in u_low.split("://")[-1] or "%3a" in u_low:
         return False
-    if any(x in u_low for x in ["catalogsearch", "natacion-zone3", "swimming-triathlon", "/trajes-", "/neoprenos-", "/monos-", "/mono-triatlon", "/mono-de-triatlon", "/banadores-", "/bañadores-", "/banador-", "/bañador-", "/gafas-", "/gorros-", "/gorro-", "/boyas-", "/boya-", "/calcetines-", "/guantes-", "/pantalon-", "/camiseta-", "/chaleco-", "/top-", "glide"]):
+    if any(x in u_low for x in ["catalogsearch", "natacion-zone3", "swimming-triathlon", "/trajes-", "/neoprenos-", "/monos-", "/mono-triatlon", "/mono-de-triatlon", "/banadores-", "/bañadores-", "/banador-", "/bañador-", "/gafas-", "/gorros-", "/gorro-", "/boyas-", "/boya-", "/calcetines-", "/guantes-", "/pantalon-", "/camiseta-", "/chaleco-", "/top-", "glide", "ascend"]):
         return False
     if country == "ES":
         return bool(re.search(r"deporvillage\.(?:com|es)/(?:(?:traje-(?:de-)?|shorty-)?)neopreno-zone3-", u_low)) or ("deporvillage." in u_low and "zone3" in u_low and "swimrun" in u_low)
@@ -147,7 +151,6 @@ OPERATOR_CATALOG_URLS = {
     ("ES", "Deporvillage"): [
         "https://www.deporvillage.com/natacion-zone3",
         "https://www.deporvillage.com/catalogsearch/result/?q=zone3+neopreno",
-        "https://www.deporvillage.com/catalogsearch/result/?q=zone3+ascend",
         "https://www.deporvillage.com/catalogsearch/result/?q=zone3+sin+mangas",
         "https://www.deporvillage.com/catalogsearch/result/?q=zone3+sleeveless",
         "https://www.deporvillage.com/catalogsearch/result/?q=zone3+versa",
@@ -211,7 +214,6 @@ OPERATOR_CATALOG_URLS = {
         "https://www.deporvillage.co.uk/swimming-triathlon%3Azone3%3Aneoprene_wetsuits",
         "https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+wetsuit",
         "https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+advance+women",
-        "https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+ascend",
         "https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+sleeveless",
         "https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+versa",
         "https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+versa+women",
@@ -304,16 +306,6 @@ DIRECT_CANDIDATE_PROBES = {
         "https://www.deporvillage.com/traje-de-neopreno-zone3-vanquish-x-mujer",
         "https://www.deporvillage.com/traje-neopreno-zone3-vanquish-x-mujer-2"
     ],
-    ("ES", "Deporvillage", "WS26MGLISL101"): [
-        "https://www.deporvillage.com/traje-neopreno-zone3-ascend-sin-mangas",
-        "https://www.deporvillage.com/traje-de-neopreno-zone3-ascend-sin-mangas",
-        "https://www.deporvillage.com/traje-neopreno-zone3-ascend-sleeveless"
-    ],
-    ("ES", "Deporvillage", "WS26WGLISL101"): [
-        "https://www.deporvillage.com/traje-neopreno-zone3-ascend-sin-mangas-mujer",
-        "https://www.deporvillage.com/traje-de-neopreno-zone3-ascend-sin-mangas-mujer",
-        "https://www.deporvillage.com/traje-neopreno-zone3-ascend-sleeveless-mujer"
-    ],
     ("ES", "Deporvillage", "WS25WSRV101"): [
         "https://www.deporvillage.com/traje-neopreno-zone3-versa-swimrun-mujer",
         "https://www.deporvillage.com/traje-de-neopreno-zone3-versa-swimrun-mujer",
@@ -327,14 +319,6 @@ DIRECT_CANDIDATE_PROBES = {
         "https://www.deporvillage.co.uk/zone3-advance-wetsuit-women"
     ],
 
-    ("UK", "Deporvillage", "WS26MGLISL101"): [
-        "https://www.deporvillage.co.uk/zone3-ascend-sleeveless-wetsuit-black-grey",
-        "https://www.deporvillage.co.uk/zone3-ascend-sleeveless-wetsuit"
-    ],
-    ("UK", "Deporvillage", "WS26WGLISL101"): [
-        "https://www.deporvillage.co.uk/zone3-ascend-sleeveless-wetsuit-black-grey-women",
-        "https://www.deporvillage.co.uk/zone3-ascend-sleeveless-wetsuit-women"
-    ],
     ("ES", "Wetsuit Outlet", "WS25WASP101"): [
         "https://www.wetsuitoutlet.es/2026-zone3-mujer-aspire-neopreno-ws25wasp-black-chalk-p-53918.html?currency=EUR",
         "https://www.wetsuitoutlet.es/2026-zone3-mujer-aspire-neopreno-ws25wasp101-black-chalk-p-53918.html?currency=EUR"
@@ -462,12 +446,17 @@ def normalize_price(val_str):
     except:
         return None
 
-def validate_product_identity(text_to_check, url, code, model_name):
+def validate_product_identity(text_to_check, url, code, model_name, require_keyword_in_text=False):
+    raw_text = str(text_to_check or "").lower()
+    norm_text = re.sub(r"[_/\-|.,;:()\[\]]+", " ", raw_text)
     raw_combined = f"{text_to_check} {url}".lower()
     # Normalize underscores, hyphens, slashes, and punctuation to spaces so \b word-boundary regexes work on underscore URLs (e.g. Alltricks _para_mujer_)
     combined = re.sub(r"[_/\-|.,;:()\[\]]+", " ", raw_combined)
     keywords = MODEL_KEYWORDS.get(code, [])
-    if keywords and not any(k in raw_combined or k in combined for k in keywords):
+    if require_keyword_in_text and raw_text.strip():
+        if keywords and not (any(k in raw_text or k in norm_text for k in keywords) or code.lower() in raw_text):
+            return False, f"El títol/H1 de la pàgina ('{text_to_check[:45]}') no correspon al model ({'/'.join(keywords)}) [possible redirecció]"
+    elif keywords and not any(k in raw_combined or k in combined for k in keywords):
         return False, f"El producte ('{text_to_check[:45]}') no conté el model ({'/'.join(keywords)})"
 
     if "GLISL" in code:
@@ -881,6 +870,13 @@ def parse_html_fast_stdlib(html_str, base_url, zprod=None):
 
         next_data_str, next_rsc_txt = extract_nextjs_hydration_raw(html_str)
 
+        canonical_url = ""
+        m_can = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)["\']', head_html, flags=re.I)
+        if not m_can:
+            m_can = re.search(r'<meta[^>]+property=["\']og:url["\'][^>]+content=["\']([^"\']+)["\']', head_html, flags=re.I)
+        if m_can:
+            canonical_url = m_can.group(1).strip()
+
         meta_curr = ""
         m_mc = re.search(r'<meta[^>]+(?:property|name|itemprop)=["\'](?:product:price:currency|og:price:currency|priceCurrency)["\'][^>]+content=["\']([^"\']+)["\']', head_html, flags=re.I)
         if not m_mc:
@@ -1031,6 +1027,7 @@ def parse_html_fast_stdlib(html_str, base_url, zprod=None):
             "nextDataJson": next_data_str,
             "nextRscText": next_rsc_txt,
             "wooVarPrices": woo_var_prices,
+            "canonicalUrl": canonical_url,
             "metaCurr": meta_curr,
             "metaPrice": meta_price,
             "domPrices": dom_prices,
@@ -1258,15 +1255,19 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                             await throttled_domain_guard(p_url)
                             resp = await page.goto(p_url, wait_until="domcontentloaded", timeout=10000)
                             if resp and resp.status == 200:
+                                if is_generic_category_url(page.url):
+                                    continue
                                 await page.wait_for_timeout(800)
                                 page_title_h1 = await page.evaluate("() => (document.title || '') + ' | ' + Array.from(document.querySelectorAll('h1')).map(e => e.innerText).join(' ')")
                         if (not page_title_h1 or "moment" in page_title_h1.lower()) and ZYTE_API_KEY:
                             dom_is_blocked = True
                             zinfo = await fetch_via_zyte(page, p_url, country)
                             if zinfo:
+                                if zinfo.get("canonicalUrl") and is_generic_category_url(zinfo["canonicalUrl"]):
+                                    continue
                                 page_title_h1 = f"{zinfo.get('title', '')} | {zinfo.get('h1', '')}"
                         if page_title_h1:
-                            id_ok, _ = validate_product_identity(page_title_h1, p_url, row["code"], row["model"])
+                            id_ok, _ = validate_product_identity(page_title_h1, p_url, row["code"], row["model"], require_keyword_in_text=True)
                             if id_ok:
                                 row["url"] = p_url
                                 row["_rediscovered_today"] = True
@@ -1422,7 +1423,7 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                             inspected_candidates[cand_href] = p_title_h1
                         cand_h1 = inspected_candidates.get(cand_href, "")
                         if cand_h1:
-                            id_ok, _ = validate_product_identity(cand_h1, cand_href, code, model_name)
+                            id_ok, _ = validate_product_identity(cand_h1, cand_href, code, model_name, require_keyword_in_text=True)
                             if id_ok:
                                 if country == "ES" and "proswimwear.es" in cand_href.lower() and "wmc-currency=" not in cand_href.lower():
                                     sep = "&" if "?" in cand_href else "?"
@@ -1518,7 +1519,10 @@ def evaluate_page_info_candidates(page_info, row, source_prefix=""):
     if is_challenge_title or is_empty_shell:
         return None, False, "BLOCKED_CAPTCHA", "Bloqueig anti-bot / Challenge detectat"
 
-    id_ok, id_msg = validate_product_identity(title_h1, url, code, model_name)
+    can_u = str(page_info.get("canonicalUrl") or "").strip()
+    if can_u and is_generic_category_url(can_u):
+        return None, False, "HTTP_ERROR", f"Redirecció a pàgina genèrica/categoria ({can_u[:60]})"
+    id_ok, id_msg = validate_product_identity(title_h1, can_u or url, code, model_name, require_keyword_in_text=True)
     if not id_ok:
         if any(c in body_low for c in ["verify you are human", "cf-chl-bypass", "enable javascript and cookies", "unusual traffic"]):
             return None, False, "BLOCKED_CAPTCHA", "Bloqueig anti-bot / Captcha detectat"
@@ -2027,6 +2031,9 @@ async def extract_verified_pdp_price(page, row, force_zyte_only=False):
             elif resp.status >= 400:
                 status_code, evidence_str = "HTTP_ERROR", f"Error HTTP {resp.status}"
                 continue
+            elif is_generic_category_url(page.url):
+                status_code, evidence_str = "HTTP_ERROR", f"Redirecció HTTP a categoria genèrica ({page.url[:60]})"
+                continue
             else:
                 is_depor_or_next = ("deporvillage." in cand_u.lower())
                 if is_depor_or_next:
@@ -2233,6 +2240,10 @@ def enforce_history_hygiene(history):
         if h.get("country") == "UK" and h.get("operator") == "Start Fitness" and h.get("code") == "WS25MSRV101":
             h["audit_status"] = "QUARANTINED_EXCLUDED_MODEL"
             h["quarantine_reason"] = PERMANENT_EXCLUSIONS["UK-STA-WS25MSRV101"]
+            continue
+        if h.get("operator") == "Deporvillage" and h.get("code") in ("WS26MGLISL101", "WS26WGLISL101"):
+            h["audit_status"] = "QUARANTINED_EXCLUDED_MODEL"
+            h["quarantine_reason"] = "Exclòs permanentment (v13.0): Deporvillage no comercialitza el model Ascend."
             continue
         if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
             h["audit_status"] = "QUARANTINED_EX_RENTAL"
@@ -2563,7 +2574,7 @@ async def main():
     domain_blocks = {}
     CIRCUIT_BREAKER_LIMIT = 1 if ZYTE_API_KEY else 2
 
-    print(f"Starting Zone3 RetentionGuard v12.9 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
+    print(f"Starting Zone3 RetentionGuard v13.0 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
