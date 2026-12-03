@@ -25,8 +25,8 @@ from playwright.async_api import async_playwright
 ZYTE_API_KEY = os.environ.get("ZYTE_API_KEY", "").strip()
 START_MONOTONIC = time.monotonic()
 PHASE2_START_MONOTONIC = None
-PHASE2_BUDGET_SEC = 1080      # 18-minute dedicated budget for 100% automatic Phase 2 Auto-Discovery (freed by Dual-Lane ES || UK)
-MAX_TOTAL_RUNTIME_SEC = 2280  # 38-minute global safety cap (leaves 7-min buffer inside 45-min GitHub Actions workflow)
+PHASE2_BUDGET_SEC = 720       # 12-minute dedicated budget for 100% automatic Phase 2 Auto-Discovery
+MAX_TOTAL_RUNTIME_SEC = 1920  # 32-minute global safety cap (guarantees total GitHub Actions job finishes in ~34 min)
 
 PERMANENT_EXCLUSIONS = {
     "UK-DEP-WS21WADV101": "Exclosa fitxa Advance Plus (model diferent de WS21WADV101 Advance estàndard)",
@@ -72,7 +72,7 @@ SECONDARY_OPERATORS = {
 
 def is_secondary_operator(country, operator):
     return (country, operator) in SECONDARY_OPERATORS
-MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.0): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
+MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.1): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
 CLEAN_NEW_MIN_RATIO = 0.50             # 1.0 - 0.50
 MIXED_EX_RENTAL_MIN_RATIO = 0.60       # Bloqueig estructural en fitxes amb selector mixt Ex-Rental (p. ex. < £420 a Vanquish-X)
 ZYTE_CONCURRENCY_SEM = None
@@ -1285,6 +1285,8 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
             # 1. Build deduplicated list of catalog + targeted internal search URLs for missing models
             op_discovery_urls = list(cat_urls)
             for row in rows:
+                if f"Auto-Audit completat ({today_str})" in str(row.get("evidence") or "") and row.get("id") not in broken_row_ids:
+                    continue
                 code = row["code"]
                 model_name = row["model"]
                 ean = MODEL_EANS.get(code, "")
@@ -2243,7 +2245,7 @@ def enforce_history_hygiene(history):
             continue
         if h.get("operator") == "Deporvillage" and h.get("code") in ("WS26MGLISL101", "WS26WGLISL101"):
             h["audit_status"] = "QUARANTINED_EXCLUDED_MODEL"
-            h["quarantine_reason"] = "Exclòs permanentment (v13.0): Deporvillage no comercialitza el model Ascend."
+            h["quarantine_reason"] = "Exclòs permanentment (v13.1): Deporvillage no comercialitza el model Ascend."
             continue
         if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
             h["audit_status"] = "QUARANTINED_EX_RENTAL"
@@ -2574,7 +2576,7 @@ async def main():
     domain_blocks = {}
     CIRCUIT_BREAKER_LIMIT = 1 if ZYTE_API_KEY else 2
 
-    print(f"Starting Zone3 RetentionGuard v13.0 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
+    print(f"Starting Zone3 RetentionGuard v13.1 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
@@ -2778,6 +2780,8 @@ async def main():
 
             async def _verify_p2_lane(lane_p2, page):
                 for row in lane_p2:
+                    if is_time_budget_exceeded(margin_sec=20):
+                        break
                     row.pop("_rediscovered_today", None)
                     dom = get_domain(row["url"])
                     min_price, is_oos, status_code, evidence_str = await extract_verified_pdp_price(

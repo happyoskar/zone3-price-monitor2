@@ -28,8 +28,8 @@
     "code": "WS22MVAN101",
     "model": "Men's Vanquish-X Wetsuit",
     "pvp": 859,
-    "price": 607.0,
-    "disc_imp": 252.0,
+    "price": 607,
+    "disc_imp": 252,
     "disc_pct": 29.3,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-vanquish-x",
     "status": "VERIFIED",
@@ -57,7 +57,7 @@
     "last_read": "2026-11-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-11-27) · Revisió avui (2026-12-03-AM): Cap preu principal (EUR) validat a la fitxa",
+    "evidence": "PDP Verificada (EUR 429.99) · SKU/Model validat a fitxa individual (2026-11-26-AM)",
     "freshness": "HISTORICAL_PDP",
     "retention_status": "DELISTED_CONFIRMED",
     "tier": "SHORTLIST"
@@ -103,8 +103,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRI-WS22MVAN101",
@@ -145,8 +144,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS22WVAN101",
@@ -177,8 +175,8 @@
     "code": "WS22WVAN101",
     "model": "Women's Vanquish-X Wetsuit",
     "pvp": 859,
-    "price": 677.0,
-    "disc_imp": 182.0,
+    "price": 677,
+    "disc_imp": 182,
     "disc_pct": 21.2,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-vanquish-x-mujer",
     "status": "VERIFIED",
@@ -206,7 +204,7 @@
     "last_read": "2026-11-28",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-11-28) · Revisió avui (2026-12-03-AM): Cap preu principal (EUR) validat a la fitxa",
+    "evidence": "PDP Verificada (EUR 429.99) · SKU/Model validat a fitxa individual (2026-11-26-AM)",
     "freshness": "HISTORICAL_PDP",
     "retention_status": "DELISTED_CONFIRMED",
     "tier": "SHORTLIST"
@@ -229,8 +227,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS22WVAN101",
@@ -250,8 +247,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRI-WS22WVAN101",
@@ -292,8 +288,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS25MASP101",
@@ -324,8 +319,8 @@
     "code": "WS25MASP101",
     "model": "Men's Aspire Wetsuit",
     "pvp": 689,
-    "price": 495.0,
-    "disc_imp": 194.0,
+    "price": 495,
+    "disc_imp": 194,
     "disc_pct": 28.2,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-aspire-2",
     "status": "VERIFIED",
@@ -347,7 +342,7 @@
     "pvp": 689,
     "price": 481.99,
     "disc_imp": 207.01,
-    "disc_pct": 30.0,
+    "disc_pct": 30,
     "url": "https://www.bike24.es/productos/905637",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -368,7 +363,7 @@
     "pvp": 689,
     "price": 475.29,
     "disc_imp": 213.71,
-    "disc_pct": 31.0,
+    "disc_pct": 31,
     "url": "https://sportano.com/p/610052/men-s-triathlon-wetsuit-zone3-aspire-black-chalk",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -473,8 +468,8 @@
     "code": "WS25WASP101",
     "model": "Women's Aspire Wetsuit",
     "pvp": 689,
-    "price": 505.0,
-    "disc_imp": 184.0,
+    "price": 505,
+    "disc_imp": 184,
     "disc_pct": 26.7,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-aspire-mujer-2",
     "status": "VERIFIED",
@@ -496,7 +491,7 @@
     "pvp": 689,
     "price": 481.99,
     "disc_imp": 207.01,
-    "disc_pct": 30.0,
+    "disc_pct": 30,
     "url": "https://www.bike24.es/productos/1004856",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -525,8 +520,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS25WASP101",
@@ -546,8 +540,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRI-WS25WASP101",
@@ -588,8 +581,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS24MVIS101",
@@ -620,8 +612,8 @@
     "code": "WS24MVIS101",
     "model": "Men's Vision Wetsuit",
     "pvp": 499,
-    "price": 432.0,
-    "disc_imp": 67.0,
+    "price": 432,
+    "disc_imp": 67,
     "disc_pct": 13.4,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-terraprene-vision",
     "status": "VERIFIED",
@@ -672,8 +664,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS24MVIS101",
@@ -767,8 +758,8 @@
     "code": "WS24WVIS101",
     "model": "Women's Vision Wetsuit",
     "pvp": 499,
-    "price": 401.0,
-    "disc_imp": 98.0,
+    "price": 401,
+    "disc_imp": 98,
     "disc_pct": 19.6,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-terraprene-vision-mujer",
     "status": "VERIFIED",
@@ -819,8 +810,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS24WVIS101",
@@ -882,8 +872,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS21MADV101",
@@ -979,7 +968,7 @@
     "pvp": 369,
     "price": 368.99,
     "disc_imp": 0.01,
-    "disc_pct": 0.0,
+    "disc_pct": 0,
     "url": "https://www.wetsuitoutlet.es/en-es/2026-zone3-mens-advance-swim-wetsuit-ws21madv-black-blue-p-38382.html",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1042,7 +1031,7 @@
     "pvp": 369,
     "price": 283.99,
     "disc_imp": 85.01,
-    "disc_pct": 23.0,
+    "disc_pct": 23,
     "url": "https://www.tradeinn.com/swiminn/es/zone3-traje-de-neopreno-de-manga-larga-para-mujer-advance/137937161/p?country=es",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1061,8 +1050,8 @@
     "code": "WS21WADV101",
     "model": "Women's Advance Wetsuit",
     "pvp": 369,
-    "price": 309.0,
-    "disc_imp": 60.0,
+    "price": 309,
+    "disc_imp": 60,
     "disc_pct": 16.3,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-advance-mujer",
     "status": "VERIFIED",
@@ -1105,7 +1094,7 @@
     "pvp": 369,
     "price": 261.89,
     "disc_imp": 107.11,
-    "disc_pct": 29.0,
+    "disc_pct": 29,
     "url": "https://sportano.com/p/118145/women-s-zone3-advence-triathlon-wetsuit-ws21wadv101",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1233,7 +1222,7 @@
     "pvp": 259,
     "price": 183.99,
     "disc_imp": 75.01,
-    "disc_pct": 29.0,
+    "disc_pct": 29,
     "url": "https://www.bike24.es/productos/449868",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1319,7 +1308,7 @@
     "pvp": 259,
     "price": 183.87,
     "disc_imp": 75.13,
-    "disc_pct": 29.0,
+    "disc_pct": 29,
     "url": "https://www.alltricks.es/F-46286-combinaisons-_-maillots-de-bain/P-2240827-traje_de_neopreno_zone3__agiletriathlon_negro_plata",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1468,7 +1457,7 @@
     "pvp": 259,
     "price": 183.99,
     "disc_imp": 75.01,
-    "disc_pct": 29.0,
+    "disc_pct": 29,
     "url": "https://www.alltricks.es/F-46286-combinaisons-_-maillots-de-bain/P-3121131-traje_de_neopreno_para_triatlon_zone3_agile_para_mujer_negro_rosa",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1489,7 +1478,7 @@
     "pvp": 179,
     "price": 157.49,
     "disc_imp": 21.51,
-    "disc_pct": 12.0,
+    "disc_pct": 12,
     "url": "https://www.tradeinn.com/swiminn/es/zone3-traje-de-neopreno-sin-mangas-ascend/142771415/p?country=es",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1531,7 +1520,7 @@
     "pvp": 179,
     "price": 144.99,
     "disc_imp": 34.01,
-    "disc_pct": 19.0,
+    "disc_pct": 19,
     "url": "https://www.bike24.es/productos/1004857",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1622,8 +1611,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS26WGLISL101",
@@ -1635,7 +1623,7 @@
     "pvp": 179,
     "price": 157.49,
     "disc_imp": 21.51,
-    "disc_pct": 12.0,
+    "disc_pct": 12,
     "url": "https://www.tradeinn.com/swiminn/es/zone3-traje-de-neopreno-sin-mangas-para-mujer-ascend/142771416/p?country=es",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1683,7 +1671,7 @@
     "last_read": "2026-10-11",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-10-11) · Revisió avui (2026-12-03-AM): Cap preu principal (EUR) validat a la fitxa",
+    "evidence": "PDP Verificada (EUR 147.99) · SKU/Model validat a fitxa individual",
     "freshness": "HISTORICAL_PDP",
     "retention_status": "DELISTED_CONFIRMED",
     "tier": "SHORTLIST"
@@ -1706,8 +1694,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS26WGLISL101",
@@ -1768,8 +1755,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS25MACTF101",
@@ -1852,8 +1838,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS25MACTF101",
@@ -1915,8 +1900,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS25WACTF101",
@@ -1949,7 +1933,7 @@
     "pvp": 229,
     "price": 196.95,
     "disc_imp": 32.05,
-    "disc_pct": 14.0,
+    "disc_pct": 14,
     "url": "https://www.deporvillage.com/traje-neopreno-zone3-active-flex-mujer",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -1978,8 +1962,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-SPO-WS25WACTF101",
@@ -1999,8 +1982,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS25WACTF101",
@@ -2081,7 +2063,7 @@
     "last_read": "2026-11-30",
     "out_of_stock": true,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-11-30) · Revisió avui (2026-12-03-AM): Cap preu principal (EUR) validat a la fitxa",
+    "evidence": "Auditada fitxa 137937167 (18/11): Esgotat / sense preu actiu per a ES (només romanent 133,99€ a FI)",
     "freshness": "HISTORICAL_PDP",
     "tier": "SHORTLIST",
     "retention_status": "OOS_NO_PRICE"
@@ -2146,8 +2128,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS25MSRV101",
@@ -2167,8 +2148,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRI-WS25MSRV101",
@@ -2188,8 +2168,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Triathlon24 (ES) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-ALL-WS25MSRV101",
@@ -2209,8 +2188,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRA-WS25WSRV101",
@@ -2230,8 +2208,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-01)]: Catàleg i cercador de Trade Inn (ES) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-DEP-WS25WSRV101",
@@ -2243,7 +2220,7 @@
     "pvp": 259,
     "price": 157.95,
     "disc_imp": 101.05,
-    "disc_pct": 39.0,
+    "disc_pct": 39,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-versa-swimrun-mujer",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2272,8 +2249,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-SPO-WS25WSRV101",
@@ -2293,8 +2269,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-WET-WS25WSRV101",
@@ -2314,8 +2289,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-TRI-WS25WSRV101",
@@ -2335,8 +2309,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Triathlon24 (ES) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-ALL-WS25WSRV101",
@@ -2356,8 +2329,7 @@
     "is_from": false,
     "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-TRA-WS22MVAN101",
@@ -2411,7 +2383,7 @@
     "pvp": 699,
     "price": 419.39,
     "disc_imp": 279.61,
-    "disc_pct": 40.0,
+    "disc_pct": 40,
     "url": "https://www.sportsshoes.com/product/zne533/zone3-vanquish-x-men's-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2457,8 +2429,8 @@
     "code": "WS22MVAN101",
     "model": "Men's Vanquish-X Wetsuit",
     "pvp": 699,
-    "price": 584.0,
-    "disc_imp": 115.0,
+    "price": 584,
+    "disc_imp": 115,
     "disc_pct": 16.5,
     "url": "https://www.sigmasports.com/item/Zone3/Vanquish-X-Wetsuit/X5AZ",
     "status": "VERIFIED",
@@ -2486,10 +2458,9 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Cerca automàtica a Wetsuit Outlet (2026-12-02): pendent de completar escombrat de catàleg",
+    "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-TRA-WS22WVAN101",
@@ -2501,7 +2472,7 @@
     "pvp": 699,
     "price": 566.49,
     "disc_imp": 132.51,
-    "disc_pct": 19.0,
+    "disc_pct": 19,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-vanquish-x-woman-long-sleeve-neoprene-wetsuit/138472237/p?country=uk",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2543,7 +2514,7 @@
     "pvp": 699,
     "price": 419.39,
     "disc_imp": 279.61,
-    "disc_pct": 40.0,
+    "disc_pct": 40,
     "url": "https://www.sportsshoes.com/product/zne534/zone3-vanquish-x-women's-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2589,8 +2560,8 @@
     "code": "WS22WVAN101",
     "model": "Women's Vanquish-X Wetsuit",
     "pvp": 699,
-    "price": 584.0,
-    "disc_imp": 115.0,
+    "price": 584,
+    "disc_imp": 115,
     "disc_pct": 16.5,
     "url": "https://www.sigmasports.com/item/Zone3/Vanquish-X-Womens-Wetsuit/X5B9",
     "status": "VERIFIED",
@@ -2618,10 +2589,9 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Cerca automàtica a Wetsuit Outlet (2026-12-02): pendent de completar escombrat de catàleg",
+    "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-TRA-WS25MASP101",
@@ -2681,10 +2651,9 @@
     "last_read": "",
     "out_of_stock": true,
     "is_from": false,
-    "evidence": "Lectura històrica () · [2026-12-03-AM: Safata Opció C (>50%, -81.8%): JSON-LD price [GBP | Mercat UK] (99.99 £) · Producte: 'ZONE3 Zone 3 Aspire Wetsuit']",
-    "freshness": "HISTORICAL_PDP",
-    "tier": "SHORTLIST",
-    "retention_status": "REVIEW_DEEP_DISCOUNT"
+    "evidence": "Auditada fitxa ZNE66 (18/11): Fitxa antiga (RRP £374.99 vs £549 AW26) i fora d'estoc actual",
+    "freshness": "NONE",
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-MY -WS25MASP101",
@@ -2696,7 +2665,7 @@
     "pvp": 549,
     "price": 438.97,
     "disc_imp": 110.03,
-    "disc_pct": 20.0,
+    "disc_pct": 20,
     "url": "https://mytriathlon.co.uk/zone3-aspire-wetsuit-mens-black-chalk-2025/",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2715,8 +2684,8 @@
     "code": "WS25MASP101",
     "model": "Men's Aspire Wetsuit",
     "pvp": 549,
-    "price": 446.0,
-    "disc_imp": 103.0,
+    "price": 446,
+    "disc_imp": 103,
     "disc_pct": 18.8,
     "url": "https://www.sigmasports.com/item/Zone3/Aspire-Mens-Swimming---Triathlon-Wetsuit/14FCK",
     "status": "VERIFIED",
@@ -2809,8 +2778,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-03)]: Catàleg i cercador de Sportshoes (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-MY -WS25WASP101",
@@ -2822,7 +2790,7 @@
     "pvp": 549,
     "price": 438.97,
     "disc_imp": 110.03,
-    "disc_pct": 20.0,
+    "disc_pct": 20,
     "url": "https://mytriathlon.co.uk/zone3-aspire-wetsuit-womens-black-chalk-2025/",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2841,8 +2809,8 @@
     "code": "WS25WASP101",
     "model": "Women's Aspire Wetsuit",
     "pvp": 549,
-    "price": 452.0,
-    "disc_imp": 97.0,
+    "price": 452,
+    "disc_imp": 97,
     "disc_pct": 17.7,
     "url": "https://www.sigmasports.com/item/Zone3/Womens-Aspire-Wetsuit/14FCW",
     "status": "VERIFIED",
@@ -2885,7 +2853,7 @@
     "pvp": 399,
     "price": 326.99,
     "disc_imp": 72.01,
-    "disc_pct": 18.0,
+    "disc_pct": 18,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-terraprene-vision-long-sleeve-neoprene-wetsuit/140374093/p?country=uk",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2927,7 +2895,7 @@
     "pvp": 399,
     "price": 359.09,
     "disc_imp": 39.91,
-    "disc_pct": 10.0,
+    "disc_pct": 10,
     "url": "https://www.sportsshoes.com/product/zne435/zone3-terraprene-vision-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2948,7 +2916,7 @@
     "pvp": 399,
     "price": 338.97,
     "disc_imp": 60.03,
-    "disc_pct": 15.0,
+    "disc_pct": 15,
     "url": "https://mytriathlon.co.uk/zone3-terraprene-vision-wetsuit-mens-black-turquoise-2025/",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -2977,8 +2945,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS24MVIS101",
@@ -3011,7 +2978,7 @@
     "pvp": 399,
     "price": 326.99,
     "disc_imp": 72.01,
-    "disc_pct": 18.0,
+    "disc_pct": 18,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-terraprene-vision-woman-long-sleeve-neoprene-wetsuit/140374092/p?country=uk",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3053,7 +3020,7 @@
     "pvp": 399,
     "price": 359.09,
     "disc_imp": 39.91,
-    "disc_pct": 10.0,
+    "disc_pct": 10,
     "url": "https://www.sportsshoes.com/product/zne448/zone3-terraprene-vision-women's-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3074,7 +3041,7 @@
     "pvp": 399,
     "price": 338.97,
     "disc_imp": 60.03,
-    "disc_pct": 15.0,
+    "disc_pct": 15,
     "url": "https://mytriathlon.co.uk/zone3-terraprene-vision-wetsuit-womens-black-lilac-2025/",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3103,8 +3070,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS24WVIS101",
@@ -3179,7 +3145,7 @@
     "pvp": 299,
     "price": 179.39,
     "disc_imp": 119.61,
-    "disc_pct": 40.0,
+    "disc_pct": 40,
     "url": "https://www.sportsshoes.com/product/zne93/zone3-advance-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3219,8 +3185,8 @@
     "code": "WS21MADV101",
     "model": "Men's Advance Wetsuit",
     "pvp": 299,
-    "price": 253.0,
-    "disc_imp": 46.0,
+    "price": 253,
+    "disc_imp": 46,
     "disc_pct": 15.4,
     "url": "https://www.sigmasports.com/item/Zone3/Advance-Wetsuit/TM3R",
     "status": "VERIFIED",
@@ -3305,7 +3271,7 @@
     "pvp": 299,
     "price": 179.39,
     "disc_imp": 119.61,
-    "disc_pct": 40.0,
+    "disc_pct": 40,
     "url": "https://www.sportsshoes.com/product/zne110/zone3-advance-women's-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3345,8 +3311,8 @@
     "code": "WS21WADV101",
     "model": "Women's Advance Wetsuit",
     "pvp": 299,
-    "price": 258.0,
-    "disc_imp": 41.0,
+    "price": 258,
+    "disc_imp": 41,
     "disc_pct": 13.7,
     "url": "https://www.sigmasports.com/item/Zone3/Advance-Womens-Wetsuit/TMED",
     "status": "VERIFIED",
@@ -3431,7 +3397,7 @@
     "pvp": 219,
     "price": 197.09,
     "disc_imp": 21.91,
-    "disc_pct": 10.0,
+    "disc_pct": 10,
     "url": "https://www.sportsshoes.com/product/zne94/zone3-agile-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3481,8 +3447,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS21MAGI116",
@@ -3557,7 +3522,7 @@
     "pvp": 219,
     "price": 197.09,
     "disc_imp": 21.91,
-    "disc_pct": 10.0,
+    "disc_pct": 10,
     "url": "https://www.sportsshoes.com/product/zne111/zone3-agile-women's-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3607,8 +3572,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS21WAGI114",
@@ -3689,9 +3653,9 @@
     "last_read": "2026-11-19",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-11-19) · Revisió avui (2026-12-03-AM): El títol/H1 de la pàgina ('ZONE3 Lava Long Distance Women's Tri Shorts |') no correspon al model (ascend/glide) [possible redirecció]",
+    "evidence": "PDP Verificada (GBP 89.99) · Lectura 2026-11-19",
     "freshness": "HISTORICAL_PDP",
-    "retention_status": "DELISTED_CONFIRMED",
+    "retention_status": "HISTORICAL_WATCH",
     "tier": "SHORTLIST"
   },
   {
@@ -3733,8 +3697,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS26MGLISL101",
@@ -3817,8 +3780,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-03)]: Catàleg i cercador de Sportshoes (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-MY -WS26WGLISL101",
@@ -3830,7 +3792,7 @@
     "pvp": 155,
     "price": 154.95,
     "disc_imp": 0.05,
-    "disc_pct": 0.0,
+    "disc_pct": 0,
     "url": "https://mytriathlon.co.uk/zone3-ascend-sleeveless-wetsuit-womens-black-grey-2026/",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3859,8 +3821,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS26WGLISL101",
@@ -3872,7 +3833,7 @@
     "pvp": 155,
     "price": 154.95,
     "disc_imp": 0.05,
-    "disc_pct": 0.0,
+    "disc_pct": 0,
     "url": "https://www.wetsuitoutlet.co.uk/2026-zone3-womens-ascend-sleeveless-wetsuit-ws26wglisl101-black-grey-p-56136.html",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3935,7 +3896,7 @@
     "pvp": 189,
     "price": 170.09,
     "disc_imp": 18.91,
-    "disc_pct": 10.0,
+    "disc_pct": 10,
     "url": "https://www.sportsshoes.com/product/zne477/zone3-active-flex-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -3985,8 +3946,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS25MACTF101",
@@ -4061,7 +4021,7 @@
     "pvp": 189,
     "price": 170.09,
     "disc_imp": 18.91,
-    "disc_pct": 10.0,
+    "disc_pct": 10,
     "url": "https://www.sportsshoes.com/product/zne485/zone3-active-flex-women's-wetsuit---aw26",
     "status": "VERIFIED",
     "last_read": "2026-12-03",
@@ -4111,8 +4071,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS25WACTF101",
@@ -4151,7 +4110,7 @@
     "last_read": "",
     "out_of_stock": true,
     "is_from": false,
-    "evidence": "Revisat (2026-12-03-AM): Cap preu principal (GBP) validat a la fitxa",
+    "evidence": "Auditada fitxa 137937167 (18/11): Esgotat / sense preu actiu per a UK",
     "freshness": "NONE",
     "tier": "SHORTLIST"
   },
@@ -4192,9 +4151,9 @@
     "last_read": "2026-11-19",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-11-19) · [2026-12-03-AM: Safata Opció C (>50%, -74.9%): JSON-LD price [GBP | Mercat UK] (54.99 £) · Producte: 'The North Face Offtrail Versa Men's Trai']",
+    "evidence": "PDP Verificada (GBP 109.99) · Lectura 2026-11-19",
     "freshness": "HISTORICAL_PDP",
-    "retention_status": "REVIEW_DEEP_DISCOUNT",
+    "retention_status": "HISTORICAL_WATCH",
     "tier": "SHORTLIST"
   },
   {
@@ -4236,8 +4195,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS25MSRV101",
@@ -4255,10 +4213,9 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Cerca automàtica a Wetsuit Outlet (2026-12-02): pendent de completar escombrat de catàleg",
+    "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-TRA-WS25WSRV101",
@@ -4278,8 +4235,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Trade Inn (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-DEP-WS25WSRV101",
@@ -4362,8 +4318,7 @@
     "is_from": false,
     "evidence": "[Auto-Audit completat (2026-12-02)]: Catàleg i cercador de Sigma (UK) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "UK-WET-WS25WSRV101",
@@ -4381,10 +4336,9 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Cerca automàtica a Wetsuit Outlet (2026-12-02): pendent de completar escombrat de catàleg",
+    "evidence": "Cap fitxa PDP localitzada al catàleg/cercador de l'operador (es re-comprova automàticament)",
     "freshness": "NONE",
-    "tier": "SHORTLIST",
-    "retention_status": "NONE"
+    "tier": "SHORTLIST"
   },
   {
     "id": "ES-365-WS22MVAN101",
@@ -5424,8 +5378,8 @@
     "code": "WS21MAGI116",
     "model": "Men's Agile Wetsuit",
     "pvp": 219,
-    "price": 198.0,
-    "disc_imp": 21.0,
+    "price": 198,
+    "disc_imp": 21,
     "disc_pct": 9.6,
     "url": "https://www.proswimwear.co.uk/product/zone3-men-s-agile-wetsuit/",
     "status": "VERIFIED",
