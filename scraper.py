@@ -22,7 +22,7 @@ def get_madrid_now():
 from urllib.parse import urlparse, quote_plus, unquote
 from playwright.async_api import async_playwright
 
-ZYTE_API_KEY = os.environ.get("ZYTE_API_KEY", "").strip()
+ZYTE_API_KEY = ""  # Paid Zyte requests are disabled.
 START_MONOTONIC = time.monotonic()
 PHASE2_START_MONOTONIC = None
 PHASE2_BUDGET_SEC = 720       # 12-minute dedicated budget for 100% automatic Phase 2 Auto-Discovery
