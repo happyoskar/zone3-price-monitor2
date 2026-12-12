@@ -103760,7 +103760,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -103793,33 +103793,37 @@
     "is_from": false,
     "url": "https://www.365rider.com/natacion/11792-neopreno-zone3-vanquish-x-negro-naranja.html",
     "audit_status": "VALID",
-    "evidence": "JSON-LD price [EUR | Mercat ES] (582.14 €) · Producte: 'Neoprene Zone3 Vanquish-X Black Orange'"
+    "evidence": "JSON-LD price [EUR | Mercat ES] (582.14 €) · Producte: 'Neoprene Zone3 Vanquish-X Black Orange'",
+    "intraday_higher_price": 628.79,
+    "audit_note": "Mantingut preu mínim diari (582.14); lectura posterior a 2026-12-12-AM: 628.79"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
     "code": "WS24WVIS101",
     "model": "Women's Vision Wetsuit",
     "pvp": 499,
-    "price": 366.2,
-    "disc_imp": 132.8,
-    "disc_pct": 26.6,
+    "price": 364.27,
+    "disc_imp": 134.73,
+    "disc_pct": 27.0,
     "out_of_stock": true,
     "is_from": false,
     "url": "https://www.365rider.com/natacion/21628-neopreno-zone3-terraprene-vision-negro-verde-mujer.html",
     "audit_status": "VALID",
-    "evidence": "DOM Principal .current-price-value [EUR | Mercat ES] (366.20 €) · H1: 'Neopreno Zone3 Terraprene Vision Negro'",
+    "evidence": "JSON-LD price [EUR | Mercat ES] (364.27 €) · Producte: 'Neopreno Zone3 Terraprene Vision Negro V'",
     "previous_price": 364.27,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 366.2,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (364.27 vs lectura prèvia d'avui 366.20)"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -103838,7 +103842,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -103857,7 +103861,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "365Rider",
@@ -103876,7 +103880,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -103895,7 +103899,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -103914,7 +103918,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -103933,7 +103937,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -103952,7 +103956,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -103971,7 +103975,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -103990,7 +103994,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Alltricks",
@@ -104009,7 +104013,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104028,7 +104032,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104047,7 +104051,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104066,7 +104070,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104085,7 +104089,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104104,7 +104108,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104123,7 +104127,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104142,7 +104146,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104161,7 +104165,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104180,7 +104184,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104199,7 +104203,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104218,7 +104222,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Bike 24",
@@ -104237,23 +104241,25 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
     "code": "WS21MADV101",
     "model": "Men's Advance Wetsuit",
     "pvp": 369,
-    "price": 288.95,
-    "disc_imp": 80.05,
-    "disc_pct": 21.7,
+    "price": 264.95,
+    "disc_imp": 104.05,
+    "disc_pct": 28.2,
     "out_of_stock": false,
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-advance",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (288.95 €) · 'Traje de neopreno Zone3 Advance negro gr'",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (264.95 €) · 'Traje de neopreno Zone3 Advance negro gr'",
     "previous_price": 264.95,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 288.95,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (264.95 vs lectura prèvia d'avui 288.95)"
   },
   {
     "timestamp": "2026-12-12",
@@ -104272,12 +104278,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-agile",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (189.95 €) · 'Traje de neopreno Zone3 Agile negro gris'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (189.95 €) · 'Traje de neopreno Zone3 Agile negro gris'",
+    "intraday_higher_price": 192.95,
+    "audit_note": "Mantingut preu mínim diari (189.95); lectura posterior a 2026-12-12-AM: 192.95"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104296,7 +104304,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104311,6 +104319,25 @@
     "url": "https://www.deporvillage.com/traje-de-neopreno-zone3-agile-mujer",
     "audit_status": "VALID",
     "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (191.95 €) · 'Traje de neopreno Zone3 Agile negro rosa'"
+  },
+  {
+    "timestamp": "2026-12-12",
+    "run_slot": "2026-12-12-AM",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
+    "country": "ES",
+    "currency": "EUR",
+    "operator": "Deporvillage",
+    "code": "WS22MVAN101",
+    "model": "Men's Vanquish-X Wetsuit",
+    "pvp": 859,
+    "price": 607.0,
+    "disc_imp": 252.0,
+    "disc_pct": 29.3,
+    "out_of_stock": false,
+    "is_from": false,
+    "url": "https://www.deporvillage.com/traje-neopreno-zone3-vanquish-x",
+    "audit_status": "VALID",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (607.00 €) · 'Traje neopreno Zone3 Vanquish-X negro na'"
   },
   {
     "timestamp": "2026-12-12",
@@ -104331,12 +104358,14 @@
     "audit_status": "VALID",
     "evidence": "DOM Principal nextjs-buybox [EUR | Mercat ES] (663.00 €) · H1: 'Traje neopreno Zone3 Vanquish-X negro '",
     "previous_price": 657.0,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 682.0,
+    "audit_note": "Mantingut preu mínim diari (663.00); lectura posterior a 2026-12-12-AM: 682.00"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104355,7 +104384,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104374,7 +104403,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104393,7 +104422,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104412,7 +104441,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104431,7 +104460,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104450,7 +104479,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104469,7 +104498,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Deporvillage",
@@ -104488,7 +104517,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -104507,7 +104536,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -104526,7 +104555,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -104545,7 +104574,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -104564,7 +104593,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -104583,7 +104612,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -104602,7 +104631,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "ProSwimwear",
@@ -104621,7 +104650,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -104640,7 +104669,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -104659,7 +104688,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -104678,7 +104707,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -104697,7 +104726,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -104716,7 +104745,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -104735,7 +104764,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Sportano",
@@ -104754,7 +104783,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104773,7 +104802,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104792,7 +104821,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104825,12 +104854,14 @@
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/es/zone3-traje-de-neopreno-de-manga-larga-para-mujer-agile/137937163/p?country=es",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (228.99 €) · 'ZONE3 Traje de neopreno de manga larga p'"
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (228.99 €) · 'ZONE3 Traje de neopreno de manga larga p'",
+    "intraday_higher_price": 230.99,
+    "audit_note": "Mantingut preu mínim diari (228.99); lectura posterior a 2026-12-12-AM: 230.99"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104851,7 +104882,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104870,7 +104901,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104905,12 +104936,14 @@
     "audit_status": "VALID",
     "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (381.99 €) · 'ZONE3 Traje de neopreno de manga larga p'",
     "previous_price": 386.99,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 386.99,
+    "audit_note": "Mantingut preu mínim diari (381.99); lectura posterior a 2026-12-12-AM: 386.99"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104929,7 +104962,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104948,7 +104981,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104969,7 +105002,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -104988,7 +105021,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -105007,7 +105040,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Trade Inn",
@@ -105028,7 +105061,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105047,7 +105080,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105066,7 +105099,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105085,7 +105118,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105104,7 +105137,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105123,7 +105156,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105142,7 +105175,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105161,7 +105194,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105180,7 +105213,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105199,7 +105232,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105218,7 +105251,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105237,7 +105270,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Triathlon24",
@@ -105256,7 +105289,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105275,7 +105308,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105294,7 +105327,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105313,7 +105346,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105332,7 +105365,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105351,7 +105384,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105370,7 +105403,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105389,7 +105422,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105408,7 +105441,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105427,7 +105460,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105446,7 +105479,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "ES",
     "currency": "EUR",
     "operator": "Wetsuit Outlet",
@@ -105465,23 +105498,25 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
     "code": "WS21MADV101",
     "model": "Men's Advance Wetsuit",
     "pvp": 299,
-    "price": 259.95,
-    "disc_imp": 39.05,
-    "disc_pct": 13.1,
+    "price": 240.95,
+    "disc_imp": 58.05,
+    "disc_pct": 19.4,
     "out_of_stock": false,
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-advance-wetsuit-black-grey-blue",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (259.95 £) · 'Zone3 Advance Wetsuit Black Grey Blue'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (240.95 £) · 'Zone3 Advance Wetsuit Black Grey Blue'",
     "previous_price": 240.95,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 259.95,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (240.95 vs lectura prèvia d'avui 259.95)"
   },
   {
     "timestamp": "2026-12-12",
@@ -105500,12 +105535,14 @@
     "is_from": false,
     "url": "https://www.deporvillage.co.uk/zone3-agile-wetsuit-black-grey",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (173.95 £) · 'Zone3 Agile wetsuit black grey'"
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (173.95 £) · 'Zone3 Agile wetsuit black grey'",
+    "intraday_higher_price": 175.95,
+    "audit_note": "Mantingut preu mínim diari (173.95); lectura posterior a 2026-12-12-AM: 175.95"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105524,7 +105561,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105559,12 +105596,14 @@
     "audit_status": "VALID",
     "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (598.95 £) · 'Zone3 Vanquish-X Wetsuit Black Orange Wo'",
     "previous_price": 594.95,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 615.95,
+    "audit_note": "Mantingut preu mínim diari (598.95); lectura posterior a 2026-12-12-AM: 615.95"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105583,7 +105622,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105602,7 +105641,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105621,7 +105660,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105640,7 +105679,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105659,7 +105698,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105678,7 +105717,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105697,7 +105736,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Deporvillage",
@@ -105716,7 +105755,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105735,7 +105774,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105754,7 +105793,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105773,7 +105812,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105792,7 +105831,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105811,7 +105850,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105830,7 +105869,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105849,7 +105888,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105868,7 +105907,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105887,7 +105926,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105906,7 +105945,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105925,7 +105964,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105944,7 +105983,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105963,7 +106002,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -105982,7 +106021,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -106001,7 +106040,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "My Triathlon",
@@ -106020,7 +106059,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -106039,7 +106078,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -106058,7 +106097,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -106077,7 +106116,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -106096,7 +106135,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -106115,7 +106154,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -106134,7 +106173,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "ProSwimwear",
@@ -106153,7 +106192,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -106172,7 +106211,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -106191,7 +106230,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -106210,7 +106249,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -106229,7 +106268,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -106248,7 +106287,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sigma",
@@ -106267,7 +106306,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106286,7 +106325,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106305,7 +106344,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106324,7 +106363,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106343,7 +106382,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106362,7 +106401,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106381,7 +106420,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106400,7 +106439,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106419,7 +106458,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106438,7 +106477,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106457,7 +106496,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Sportshoes",
@@ -106476,7 +106515,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -106495,7 +106534,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -106514,7 +106553,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -106533,7 +106572,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Start Fitness",
@@ -106552,28 +106591,30 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
     "code": "WS21MADV101",
     "model": "Men's Advance Wetsuit",
     "pvp": 299,
-    "price": 246.99,
-    "disc_imp": 52.01,
-    "disc_pct": 17.4,
+    "price": 243.99,
+    "disc_imp": 55.01,
+    "disc_pct": 18.4,
     "out_of_stock": false,
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-advance-long-sleeve-neoprene-wetsuit/137937160/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (246.99 £) · 'ZONE3 Advance long sleeve neoprene wetsu'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (243.99 £) · 'ZONE3 Advance long sleeve neoprene wetsu'",
     "previous_price": 246.49,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 246.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (243.99 vs lectura prèvia d'avui 246.99)"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106594,7 +106635,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106613,7 +106654,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106632,7 +106673,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106653,28 +106694,30 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
     "code": "WS22WVAN101",
     "model": "Women's Vanquish-X Wetsuit",
     "pvp": 699,
-    "price": 574.99,
-    "disc_imp": 124.01,
-    "disc_pct": 17.7,
+    "price": 567.49,
+    "disc_imp": 131.51,
+    "disc_pct": 18.8,
     "out_of_stock": false,
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-vanquish-x-woman-long-sleeve-neoprene-wetsuit/138472237/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (574.99 £) · 'ZONE3 Vanquish-X woman long sleeve neopr'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (567.49 £) · 'ZONE3 Vanquish-X woman long sleeve neopr'",
     "previous_price": 566.49,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 574.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (567.49 vs lectura prèvia d'avui 574.99)"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106695,28 +106738,30 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
     "code": "WS24WVIS101",
     "model": "Women's Vision Wetsuit",
     "pvp": 399,
-    "price": 331.99,
-    "disc_imp": 67.01,
-    "disc_pct": 16.8,
+    "price": 327.49,
+    "disc_imp": 71.51,
+    "disc_pct": 17.9,
     "out_of_stock": false,
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-terraprene-vision-woman-long-sleeve-neoprene-wetsuit/140374092/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (331.99 £) · 'ZONE3 Terraprene Vision woman long sleev'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (327.49 £) · 'ZONE3 Terraprene Vision woman long sleev'",
     "previous_price": 326.99,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 331.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (327.49 vs lectura prèvia d'avui 331.99)"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106737,49 +106782,53 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
     "code": "WS25MASP101",
     "model": "Men's Aspire Wetsuit",
     "pvp": 549,
-    "price": 457.99,
-    "disc_imp": 91.01,
-    "disc_pct": 16.6,
+    "price": 451.99,
+    "disc_imp": 97.01,
+    "disc_pct": 17.7,
     "out_of_stock": false,
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-aspire-long-sleeve-neoprene-wetsuit/141564545/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (457.99 £) · 'ZONE3 Aspire long sleeve neoprene wetsui'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (451.99 £) · 'ZONE3 Aspire long sleeve neoprene wetsui'",
     "previous_price": 450.99,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 457.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (451.99 vs lectura prèvia d'avui 457.99)"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
     "code": "WS25WACTF101",
     "model": "Women's Active-Flex Wetsuit",
     "pvp": 189,
-    "price": 175.99,
-    "disc_imp": 13.01,
-    "disc_pct": 6.9,
+    "price": 173.99,
+    "disc_imp": 15.01,
+    "disc_pct": 7.9,
     "out_of_stock": false,
     "is_from": false,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-active-flex-woman-long-sleeve-neoprene-wetsuit/141564543/p?country=uk",
     "audit_status": "VALID",
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (175.99 £) · 'ZONE3 Active-Flex woman long sleeve neop'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (173.99 £) · 'ZONE3 Active-Flex woman long sleeve neop'",
     "previous_price": 173.99,
-    "previous_date": "2026-12-11"
+    "previous_date": "2026-12-11",
+    "intraday_higher_price": 175.99,
+    "audit_note": "Preu mínim diari actualitzat a 2026-12-12-AM (173.99 vs lectura prèvia d'avui 175.99)"
   },
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106800,7 +106849,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106821,7 +106870,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Trade Inn",
@@ -106842,7 +106891,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106861,7 +106910,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106880,7 +106929,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106899,7 +106948,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106918,7 +106967,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106937,7 +106986,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106956,7 +107005,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106975,7 +107024,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -106994,7 +107043,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -107013,7 +107062,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
@@ -107032,7 +107081,7 @@
   {
     "timestamp": "2026-12-12",
     "run_slot": "2026-12-12-AM",
-    "timestamp_iso": "2026-12-12T00:50:53+01:00",
+    "timestamp_iso": "2026-12-12T10:51:43+01:00",
     "country": "UK",
     "currency": "GBP",
     "operator": "Wetsuit Outlet",
