@@ -19,8 +19,12 @@ def get_madrid_now():
         except Exception:
             pass
     return datetime.now(timezone(timedelta(hours=1)))
+import sys
 from urllib.parse import urlparse, quote_plus, unquote
-from playwright.async_api import async_playwright
+try:
+    from playwright.async_api import async_playwright
+except ImportError:
+    async_playwright = None
 
 ZYTE_API_KEY = os.environ.get("ZYTE_API_KEY", "").strip()
 START_MONOTONIC = time.monotonic()
@@ -72,7 +76,7 @@ SECONDARY_OPERATORS = {
 
 def is_secondary_operator(country, operator):
     return (country, operator) in SECONDARY_OPERATORS
-MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.1): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
+MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.2): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
 CLEAN_NEW_MIN_RATIO = 0.50             # 1.0 - 0.50
 MIXED_EX_RENTAL_MIN_RATIO = 0.60       # Bloqueig estructural en fitxes amb selector mixt Ex-Rental (p. ex. < £420 a Vanquish-X)
 ZYTE_CONCURRENCY_SEM = None
@@ -2245,7 +2249,7 @@ def enforce_history_hygiene(history):
             continue
         if h.get("operator") == "Deporvillage" and h.get("code") in ("WS26MGLISL101", "WS26WGLISL101"):
             h["audit_status"] = "QUARANTINED_EXCLUDED_MODEL"
-            h["quarantine_reason"] = "Exclòs permanentment (v13.1): Deporvillage no comercialitza el model Ascend."
+            h["quarantine_reason"] = "Exclòs permanentment (v13.2): Deporvillage no comercialitza el model Ascend."
             continue
         if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
             h["audit_status"] = "QUARANTINED_EX_RENTAL"
@@ -2484,6 +2488,83 @@ def save_all_state(tracking, history):
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(html_doc)
 
+def _count_clean_valid_for_date(history, target_date_str):
+    cnt = 0
+    has_evening_iso = False
+    for h in history:
+        if h.get("audit_status", "VALID") != "VALID":
+            continue
+        p_val = h.get("price")
+        d_pct = h.get("disc_pct")
+        if p_val is None or float(p_val) <= 0 or (d_pct is not None and float(d_pct) > MAX_CLEAN_NEW_DISC_PCT):
+            continue
+        if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
+            continue
+        d_str = str(h.get("timestamp", ""))[:10]
+        if d_str == target_date_str:
+            cnt += 1
+            t_iso = str(h.get("timestamp_iso") or "")
+            if t_iso.startswith(target_date_str) and len(t_iso) >= 13:
+                try:
+                    hr = int(t_iso[11:13])
+                    if hr >= 17:
+                        has_evening_iso = True
+                except ValueError:
+                    pass
+    return cnt, has_evening_iso
+
+def evaluate_schedule_gate(history, now_dt=None, event_name=None, min_daily_threshold=100):
+    """Determines in <1s whether a scheduled GitHub Actions checkpoint needs to run or can fast-skip."""
+    ev = (event_name if event_name is not None else os.environ.get("GITHUB_EVENT_NAME", "")).strip().lower()
+    now_dt = now_dt or get_madrid_now()
+    today_str = now_dt.strftime("%Y-%m-%d")
+    yesterday_str = (now_dt - timedelta(days=1)).strftime("%Y-%m-%d")
+
+    if ev != "schedule":
+        return True, f"[GATE: RUN] Disparador prioritari/manual ({ev or 'local'}) a les {now_dt.strftime('%H:%M')} CET."
+
+    today_cnt, has_today_evening = _count_clean_valid_for_date(history, today_str)
+    yest_cnt, _ = _count_clean_valid_for_date(history, yesterday_str)
+    has_older_history = any(
+        h.get("audit_status", "VALID") == "VALID"
+        and str(h.get("timestamp", ""))[:10] < yesterday_str
+        for h in history
+    )
+
+    # 1. Midnight Drift Rescue (00:00-04:59 CET): yesterday missed all runs and delayed evening cron arrived past midnight
+    if now_dt.hour < 5 and has_older_history and yest_cnt < min_daily_threshold:
+        return True, f"[GATE: RUN - RESCAT POST-MITJANIT] Ahir ({yesterday_str}) només té {yest_cnt} lectures (<{min_daily_threshold}). S'executa per cobrir {yesterday_str}."
+
+    # 2. Primary Daily Guarantee: today still has <100 valid readings -> MUST RUN immediately!
+    if today_cnt < min_daily_threshold:
+        return True, f"[GATE: RUN - COBERTURA DIÀRIA] Avui ({today_str}) té {today_cnt} lectures (<{min_daily_threshold}). S'executa lectura completa."
+
+    # 3. Morning/Afternoon Watchdog Checkpoints (<18:00 CET): today is ALREADY covered -> FAST SKIP (0 Zyte cost)
+    if now_dt.hour < 18:
+        return False, f"[GATE: SKIP] Cobertura diària d'avui ({today_str}) ja assolida ({today_cnt} lectures verificades). Estalviant Chromium i Zyte fins al vespre."
+
+    # 4. Evening Window (>=18:00 CET): allow 2nd daily pass once; skip 21:47 backup if evening pass already ran
+    if has_today_evening:
+        return False, f"[GATE: SKIP] Avui ({today_str}) ja té lectura diària ({today_cnt}) i passada de vespre completada."
+
+    return True, f"[GATE: RUN - 2a PASSADA VESPRE] Avui ({today_str}) ja té {today_cnt} lectures matinals; s'executa actualització de vespre ({now_dt.strftime('%H:%M')} CET)."
+
+def run_cli_schedule_gate():
+    try:
+        with open("data/history.json", "r", encoding="utf-8") as f:
+            history = json.load(f)
+    except Exception as exc:
+        should_run, reason = True, f"[GATE: RUN] No s'ha pogut llegir data/history.json ({exc}); s'executa per seguretat."
+    else:
+        should_run, reason = evaluate_schedule_gate(history)
+
+    print(reason)
+    gh_out = os.environ.get("GITHUB_OUTPUT", "").strip()
+    if gh_out:
+        with open(gh_out, "a", encoding="utf-8") as out_f:
+            out_f.write(f"should_run={'true' if should_run else 'false'}\n")
+    return 0
+
 async def main():
     with open("data/tracking.json", "r", encoding="utf-8") as f:
         tracking = json.load(f)
@@ -2494,9 +2575,23 @@ async def main():
 
     now_dt = get_madrid_now()
     today_str = now_dt.strftime("%Y-%m-%d")
+    yesterday_str = (now_dt - timedelta(days=1)).strftime("%Y-%m-%d")
     slot_suffix = "AM" if now_dt.hour < 14 else "PM"
     run_slot = f"{today_str}-{slot_suffix}"
     now_iso = now_dt.isoformat(timespec="seconds")
+
+    # Automatic Midnight Drift Guard: if a scheduled evening job was queued by GitHub past midnight (00:00-04:59 CET)
+    # and left yesterday completely uncovered (<100 valid readings), attribute this rescue scan to yesterday!
+    if os.environ.get("GITHUB_EVENT_NAME", "").strip().lower() == "schedule" and now_dt.hour < 5:
+        yest_cnt, _ = _count_clean_valid_for_date(history, yesterday_str)
+        has_older = any(
+            h.get("audit_status", "VALID") == "VALID" and str(h.get("timestamp", ""))[:10] < yesterday_str
+            for h in history
+        )
+        if has_older and yest_cnt < 100:
+            print(f"[MIDNIGHT DRIFT GUARD] Execució programada retardada a la matinada ({now_iso}) amb ahir ({yesterday_str}) sense cobertura ({yest_cnt} lectures). Assignant rescat automàtic a {yesterday_str}.")
+            today_str = yesterday_str
+            run_slot = f"{yesterday_str}-PM" 
 
     latest_hist_by_key = {}
     prior_dates = sorted({
@@ -2576,7 +2671,7 @@ async def main():
     domain_blocks = {}
     CIRCUIT_BREAKER_LIMIT = 1 if ZYTE_API_KEY else 2
 
-    print(f"Starting Zone3 RetentionGuard v13.1 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
+    print(f"Starting Zone3 RetentionGuard v13.2 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
@@ -2846,4 +2941,6 @@ async def main():
     )
 
 if __name__ == "__main__":
+    if "--check-schedule-gate" in sys.argv:
+        sys.exit(run_cli_schedule_gate())
     asyncio.run(main())
