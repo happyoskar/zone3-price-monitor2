@@ -78,7 +78,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (598.49 €) · Producte: 'ZONE3 Vanquish-X men's triathlon wetsuit'",
+    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (598.49 €) · Producte: 'ZONE3 Vanquish-X men's triathlon wetsuit' · [🎟️ Codi 'BOXING' aplicat a la fitxa]",
     "freshness": "LIVE_TODAY",
     "base_price": 629.99,
     "promo_code": "BLACKBELT",
@@ -122,7 +122,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (667.95 €) · 'Zone3 Vanquish-X fullsleeve wetsuit here'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (667.95 €) · H1: 'Zone3 Vanquish-X fullsleeve wetsuit here'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -269,7 +269,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (559.95 €) · 'Zone3 Vanquish-X fullsleeve wetsuit dame'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (559.95 €) · H1: 'Zone3 Vanquish-X fullsleeve wetsuit dame'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -418,7 +418,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (499.95 €) · 'Zone3 Aspire fullsleeve wetsuit heren'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (499.95 €) · H1: 'Zone3 Aspire fullsleeve wetsuit heren'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -460,7 +460,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (527.99 €) · 'ZONE3 Traje de neopreno de manga larga p'",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (527.99 €) · 'ZONE3 Traje de neopreno de manga larga p' · [Mínim diari mantingut a 2026-12-26-PM]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -565,7 +565,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (429.95 €) · 'Zone3 Aspire wetsuit lange mouw zwart/ro'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (429.95 €) · H1: 'Zone3 Aspire wetsuit lange mouw zwart/ro'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -712,7 +712,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (349.95 €) · 'Zone3 Terraprene Vision wetsuit lange mo'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (349.95 €) · H1: 'Zone3 Terraprene Vision wetsuit lange mo'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -859,7 +859,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (349.95 €) · 'Zone3 Terraprene Vision wetsuit lange mo'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (349.95 €) · H1: 'Zone3 Terraprene Vision wetsuit lange mo'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -964,7 +964,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (259.99 €) · Producte: 'ZONE3 Advence men's triathlon wetsuit bl' · [Nota cupó: detectat codi promocional 'ADVANCE' a la web sense preu final descomptat explícit]",
+    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (259.99 €) · Producte: 'ZONE3 Advence men's triathlon wetsuit bl'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -1006,7 +1006,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (294.95 €) · 'Zone3 Advance wetsuit lange mouw heren'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (294.95 €) · H1: 'Zone3 Advance wetsuit lange mouw heren'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -1155,7 +1155,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (249.95 €) · 'Zone3 Advance wetsuit lange mouw dames'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (249.95 €) · H1: 'Zone3 Advance wetsuit lange mouw dames'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -1304,7 +1304,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (206.95 €) · 'Zone3 Agile fullsleeve wetsuit heren'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (206.95 €) · H1: 'Zone3 Agile fullsleeve wetsuit heren'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -1409,7 +1409,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (199.49 €) · Producte: 'Women's ZONE3 Agile triathlon wetsuit bl'",
+    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (199.49 €) · Producte: 'Women's ZONE3 Agile triathlon wetsuit bl' · [🎟️ Codi 'BOXING' aplicat a la fitxa]",
     "freshness": "LIVE_TODAY",
     "base_price": 209.99,
     "promo_code": "BLACKBELT",
@@ -1453,7 +1453,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (206.95 €) · 'Zone3 Agile fullsleeve wetsuit dames'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (206.95 €) · H1: 'Zone3 Agile fullsleeve wetsuit dames'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -1892,7 +1892,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (169.95 €) · 'Zone3 Active-flex wetsuit lange mouw her'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (169.95 €) · H1: 'Zone3 Active-flex wetsuit lange mouw her'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2039,7 +2039,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Triathlon24.nl EU->ES] (169.95 €) · 'Zone3 Active-flex wetsuit lange mouw dam'",
+    "evidence": "Meta OG [EUR | Triathlon24.nl EU->ES] (169.95 €) · H1: 'Zone3 Active-flex wetsuit lange mouw dam'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2765,7 +2765,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (446.99 £) · 'ZONE3 Aspire woman long sleeve neoprene '",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (446.99 £) · 'ZONE3 Aspire woman long sleeve neoprene ' · [Mínim diari mantingut a 2026-12-26-PM]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2891,7 +2891,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (327.99 £) · 'ZONE3 Terraprene Vision long sleeve neop'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (327.99 £) · 'ZONE3 Terraprene Vision long sleeve neop' · [Mínim diari mantingut a 2026-12-26-PM]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3261,15 +3261,15 @@
     "code": "WS21WADV101",
     "model": "Women's Advance Wetsuit",
     "pvp": 299,
-    "price": 218.99,
-    "disc_imp": 80.01,
-    "disc_pct": 26.8,
+    "price": 215.99,
+    "disc_imp": 83.01,
+    "disc_pct": 27.8,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-advance-woman-long-sleeve-neoprene-wetsuit/137937161/p?country=uk",
     "status": "VERIFIED",
     "last_read": "2026-12-26",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (218.99 £) · 'ZONE3 Advance woman long sleeve neoprene'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (215.99 £) · 'ZONE3 Advance woman long sleeve neoprene'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -4613,7 +4613,7 @@
     "last_read": "2026-12-26",
     "out_of_stock": true,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Mercat ES] (364.27 €) · Producte: 'Neopreno Zone3 Terraprene Vision Negro V' · [Mínim diari mantingut a 2026-12-26-PM]",
+    "evidence": "JSON-LD price [EUR | Mercat ES] (364.27 €) · Producte: 'Neopreno Zone3 Terraprene Vision Negro V'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY"
   },
