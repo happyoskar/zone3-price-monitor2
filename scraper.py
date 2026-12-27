@@ -31,6 +31,7 @@ START_MONOTONIC = time.monotonic()
 PHASE2_START_MONOTONIC = None
 PHASE2_BUDGET_SEC = 720       # 12-minute dedicated budget for 100% automatic Phase 2 Auto-Discovery
 MAX_TOTAL_RUNTIME_SEC = 1920  # 32-minute global safety cap (guarantees total GitHub Actions job finishes in ~34 min)
+MIN_VISIBLE_DATE = "2026-11-17"  # Pre-17/11 imported records remain archived in history.json but are hidden from UI/compact series
 
 PERMANENT_EXCLUSIONS = {
     "UK-DEP-WS21WADV101": "Exclosa fitxa Advance Plus (model diferent de WS21WADV101 Advance estàndard)",
@@ -76,7 +77,7 @@ SECONDARY_OPERATORS = {
 
 def is_secondary_operator(country, operator):
     return (country, operator) in SECONDARY_OPERATORS
-MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.2): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
+MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.3): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
 CLEAN_NEW_MIN_RATIO = 0.50             # 1.0 - 0.50
 MIXED_EX_RENTAL_MIN_RATIO = 0.60       # Bloqueig estructural en fitxes amb selector mixt Ex-Rental (p. ex. < £420 a Vanquish-X)
 ZYTE_CONCURRENCY_SEM = None
@@ -2249,7 +2250,7 @@ def enforce_history_hygiene(history):
             continue
         if h.get("operator") == "Deporvillage" and h.get("code") in ("WS26MGLISL101", "WS26WGLISL101"):
             h["audit_status"] = "QUARANTINED_EXCLUDED_MODEL"
-            h["quarantine_reason"] = "Exclòs permanentment (v13.2): Deporvillage no comercialitza el model Ascend."
+            h["quarantine_reason"] = "Exclòs permanentment (v13.3): Deporvillage no comercialitza el model Ascend."
             continue
         if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
             h["audit_status"] = "QUARANTINED_EX_RENTAL"
@@ -2420,6 +2421,19 @@ def save_all_state(tracking, history):
             r["retention_status"] = "NONE"
             r["evidence"] = PERMANENT_EXCLUSIONS[r["id"]]
 
+    for r in tracking:
+        lr = str(r.get("last_read") or "").strip()
+        if lr and lr < MIN_VISIBLE_DATE and r.get("id") not in PERMANENT_EXCLUSIONS:
+            r["price"] = None
+            r["disc_imp"] = None
+            r["disc_pct"] = None
+            r["last_read"] = ""
+            r["out_of_stock"] = False
+            r["is_from"] = False
+            r["status"] = "PENDING_URL" if r.get("url") else "UNMAPPED"
+            r["freshness"] = "NONE"
+            r["retention_status"] = "NONE"
+
     enforce_history_hygiene(history)
     history.sort(key=lambda x: (str(x.get("timestamp", "")), str(x.get("run_slot", "")), x.get("country", ""), x.get("operator", ""), x.get("code", "")))
 
@@ -2431,6 +2445,7 @@ def save_all_state(tracking, history):
     valid_history = [
         h for h in history
         if h.get("audit_status", "VALID") == "VALID"
+        and str(h.get("timestamp", ""))[:10] >= MIN_VISIBLE_DATE
         and h.get("price") is not None
         and float(h.get("price")) > 0
         and float(h.get("disc_pct", 0)) <= MAX_CLEAN_NEW_DISC_PCT
@@ -2473,13 +2488,13 @@ def save_all_state(tracking, history):
         }
         for h in history
         if h.get("audit_status") in ("REVIEW_DEEP_DISCOUNT", "QUARANTINED_EX_RENTAL")
-        and (not cutoff_tray_date or str(h.get("timestamp", ""))[:10] >= cutoff_tray_date)
+        and str(h.get("timestamp", ""))[:10] >= max(MIN_VISIBLE_DATE, cutoff_tray_date or MIN_VISIBLE_DATE)
     ]
 
     with open("index.html", "r", encoding="utf-8") as f:
         html_doc = f.read()
 
-    quarantined_total = sum(1 for h in history if h.get("audit_status", "VALID") != "VALID")
+    quarantined_total = sum(1 for h in history if str(h.get("timestamp", ""))[:10] >= MIN_VISIBLE_DATE and h.get("audit_status", "VALID") != "VALID")
     html_doc = re.sub(r"(?:const|let) QUARANTINED_COUNT = \d+;", f"let QUARANTINED_COUNT = {quarantined_total};", html_doc)
     if "REVIEW_TRAY =" in html_doc:
         html_doc = re.sub(r"(?:const|let) REVIEW_TRAY = \[.*?\];", lambda _: "let REVIEW_TRAY = " + json.dumps(review_tray, ensure_ascii=False) + ";", html_doc, flags=re.S)
@@ -2601,7 +2616,7 @@ async def main():
         and h.get("price") is not None
         and float(h.get("price")) > 0
         and float(h.get("disc_pct", 0)) <= MAX_CLEAN_NEW_DISC_PCT
-        and str(h.get("timestamp", ""))[:10] < today_str
+        and MIN_VISIBLE_DATE <= str(h.get("timestamp", ""))[:10] < today_str
     })
     prev_scan_date = prior_dates[-1] if prior_dates else ""
     t_minus_1_keys = set()
@@ -2616,7 +2631,7 @@ async def main():
         if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
             continue
         d_str = str(h.get("timestamp", ""))[:10]
-        if not d_str:
+        if not d_str or d_str < MIN_VISIBLE_DATE:
             continue
         k = (h.get("country"), h.get("operator"), h.get("code"))
         if d_str == prev_scan_date:
@@ -2671,7 +2686,7 @@ async def main():
     domain_blocks = {}
     CIRCUIT_BREAKER_LIMIT = 1 if ZYTE_API_KEY else 2
 
-    print(f"Starting Zone3 RetentionGuard v13.2 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
+    print(f"Starting Zone3 RetentionGuard v13.3 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
