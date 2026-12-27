@@ -15,7 +15,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (520.99 €) · 'ZONE3 Traje de neopreno de manga larga V'",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (520.99 €) · 'ZONE3 Traje de neopreno de manga larga V' · [Mínim diari mantingut a 2026-12-27-PM]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -36,7 +36,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [EUR | Mercat ES] (607.00 €) · H1: 'Traje neopreno Zone3 Vanquish-X negro '",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (607.00 €) · 'Traje neopreno Zone3 Vanquish-X negro na'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -78,7 +78,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (598.49 €) · Producte: 'ZONE3 Vanquish-X men's triathlon wetsuit' · [Nota cupó: detectat codi promocional 'VANQUISH-X' a la web sense preu final descomptat explícit]",
+    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (598.49 €) · Producte: 'ZONE3 Vanquish-X men's triathlon wetsuit' · [🎟️ Codi 'BOXING' aplicat a la fitxa]",
     "freshness": "LIVE_TODAY",
     "base_price": 629.99,
     "promo_code": "BLACKBELT",
@@ -164,7 +164,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (609.99 €) · 'ZONE3 Traje de neopreno de manga larga p'",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (609.99 €) · 'ZONE3 Traje de neopreno de manga larga p' · [Mínim diari mantingut a 2026-12-27-PM]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -311,7 +311,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (534.99 €) · 'ZONE3 Traje de neopreno de manga larga A' · [Mínim diari mantingut a 2026-12-27-PM]",
+    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (534.99 €) · 'ZONE3 Traje de neopreno de manga larga A'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -1260,7 +1260,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (199.49 €) · Producte: 'Men's ZONE3 Agile triathlon wetsuit blac' · [🎟️ Codi 'BOXING' aplicat a la fitxa]",
+    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (199.49 €) · Producte: 'Men's ZONE3 Agile triathlon wetsuit blac'",
     "freshness": "LIVE_TODAY",
     "base_price": 209.99,
     "promo_code": "BLACKBELT",
@@ -1409,7 +1409,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (199.49 €) · Producte: 'Women's ZONE3 Agile triathlon wetsuit bl' · [🎟️ Codi 'BOXING' aplicat a la fitxa]",
+    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (199.49 €) · Producte: 'Women's ZONE3 Agile triathlon wetsuit bl'",
     "freshness": "LIVE_TODAY",
     "base_price": 209.99,
     "promo_code": "BLACKBELT",
@@ -1558,7 +1558,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (159.99 €) · Producte: 'Men's triathlon wetsuit ZONE3 Glide Slee'",
+    "evidence": "JSON-LD price [EUR | Sportano.com EU->ES] (159.99 €) · Producte: 'Men's triathlon wetsuit ZONE3 Glide Slee' · [Nota cupó: detectat codi promocional 'GLIDE' a la web sense preu final descomptat explícit]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -1683,7 +1683,7 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-10-11) · Revisió avui (2026-12-27-PM): Cap preu principal (EUR) validat a la fitxa",
+    "evidence": "Revisat (2026-12-27-PM): Cap preu principal (EUR) validat a la fitxa",
     "freshness": "NONE",
     "retention_status": "NONE",
     "tier": "SHORTLIST"
@@ -2060,7 +2060,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [EUR | Mercat ES] (183.99 €) · 'Traje de neopreno Zone3 Active-Flex negr' · [🎟️ Codi 'NIKENOEL10' aplicat · Preu base sense codi: 227.50 €] · [Opció C: variant Ex-Rental (216.13 €) descartada; llegit preu d'unitat nova]",
+    "evidence": "[Zyte] JSON-LD price [EUR | Mercat ES] (183.99 €) · Producte: 'Traje de neopreno Zone3 Active-Flex negr' · [🎟️ Codi 'NIKENOEL10' aplicat · Preu base sense codi: 227.50 €] · [Opció C: variant Ex-Rental (216.13 €) descartada; llegit preu d'unitat nova]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2186,7 +2186,7 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Auto-Audit completat (2026-12-25)]: Catàleg i cercador de Triathlon24 (ES) verificats, model no comercialitzat actualment",
+    "evidence": "[Auto-Audit completat (2026-12-27)]: Catàleg i cercador de Triathlon24 (ES) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
     "tier": "SHORTLIST",
     "retention_status": "NONE"
@@ -2333,7 +2333,7 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Auto-Audit completat (2026-12-25)]: Catàleg i cercador de Triathlon24 (ES) verificats, model no comercialitzat actualment",
+    "evidence": "[Auto-Audit completat (2026-12-27)]: Catàleg i cercador de Triathlon24 (ES) verificats, model no comercialitzat actualment",
     "freshness": "NONE",
     "tier": "SHORTLIST",
     "retention_status": "NONE"
@@ -2396,7 +2396,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (555.95 £) · H1: 'Zone3 Vanquish-X Wetsuit Black Orange'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (555.95 £) · 'Zone3 Vanquish-X Wetsuit Black Orange'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2438,7 +2438,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] DOM Principal .pdp-price [GBP | Mercat UK] (449.97 £) · H1: 'ZONE3 - Vanquish X Wetsuit - Men's - B' · [Opció C: variant Ex-Rental (49.00 £) descartada; llegit preu d'unitat nova]",
+    "evidence": "DOM Principal [data-product-price-with-tax] [GBP | Mercat UK] (449.97 £) · H1: 'ZONE3 - Vanquish X Wetsuit - Men's - B' · [Opció C: variant Ex-Rental (355.97 £) descartada; llegit preu d'unitat nova]",
     "freshness": "LIVE_TODAY",
     "quarantined_last_attempt": {
       "date": "2026-11-20",
@@ -2528,7 +2528,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (629.95 £) · H1: 'Zone3 Vanquish-X Wetsuit Black Orange '",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (629.95 £) · 'Zone3 Vanquish-X Wetsuit Black Orange Wo'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2549,7 +2549,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (419.39 £) · 'ZONE3 Vanquish-X Women's Wetsuit' · [Nota cupó: detectat codi promocional 'APP10' a la web sense preu final descomptat explícit]",
+    "evidence": "JSON-LD price [GBP | Mercat UK] (419.39 £) · Producte: 'ZONE3 Vanquish-X Women's Wetsuit' · [Nota cupó: detectat codi promocional 'APP10' a la web sense preu final descomptat explícit]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2660,7 +2660,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (451.95 £) · H1: 'Zone3 Aspire Wetsuit black yellow'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (451.95 £) · 'Zone3 Aspire Wetsuit black yellow'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2681,7 +2681,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": true,
     "is_from": false,
-    "evidence": "[Zyte] DOM Principal [data-testid=product-price] [GBP | Mercat UK] (374.99 £) · H1: 'ZONE3 Zone 3 Aspire Wetsuit | ZONE3 Zo' · [Nota cupó: detectat codi promocional 'APP10' a la web sense preu final descomptat explícit]",
+    "evidence": "Lectura històrica (2026-12-27) · [2026-12-27-PM: Safata Opció C (>50%, -81.8%): JSON-LD price [GBP | Mercat UK] (99.99 £) · Producte: 'ZONE3 Zone 3 Aspire Wetsuit']",
     "freshness": "LIVE_TODAY",
     "tier": "SHORTLIST",
     "retention_status": "LIVE_TODAY"
@@ -2765,7 +2765,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (446.99 £) · 'ZONE3 Aspire woman long sleeve neoprene '",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (446.99 £) · 'ZONE3 Aspire woman long sleeve neoprene ' · [Mínim diari mantingut a 2026-12-27-PM]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2786,7 +2786,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (476.95 £) · H1: 'Zone3 Aspire Wetsuit black pink Women'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (476.95 £) · 'Zone3 Aspire Wetsuit black pink Women'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2883,15 +2883,15 @@
     "code": "WS24MVIS101",
     "model": "Men's Vision Wetsuit",
     "pvp": 399,
-    "price": 327.99,
-    "disc_imp": 71.01,
-    "disc_pct": 17.8,
+    "price": 323.99,
+    "disc_imp": 75.01,
+    "disc_pct": 18.8,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-terraprene-vision-long-sleeve-neoprene-wetsuit/140374093/p?country=uk",
     "status": "VERIFIED",
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (327.99 £) · 'ZONE3 Terraprene Vision long sleeve neop'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (323.99 £) · 'ZONE3 Terraprene Vision long sleeve neop'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2912,7 +2912,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (349.95 £) · H1: 'Zone3 Terraprene Vision Wetsuit Black '",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (349.95 £) · 'Zone3 Terraprene Vision Wetsuit Black Gr'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -2933,7 +2933,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (359.09 £) · 'ZONE3 Terraprene Vision Wetsuit - SS27' · [Nota cupó: detectat codi promocional 'APP10' a la web sense preu final descomptat explícit]",
+    "evidence": "JSON-LD price [GBP | Mercat UK] (359.09 £) · Producte: 'ZONE3 Terraprene Vision Wetsuit - SS27' · [Nota cupó: detectat codi promocional 'APP10' a la web sense preu final descomptat explícit]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3038,7 +3038,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (332.95 £) · H1: 'Zone3 Terraprene Vision Wetsuit Black '",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (332.95 £) · 'Zone3 Terraprene Vision Wetsuit Black Gr'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3162,9 +3162,9 @@
     "url": "https://www.deporvillage.co.uk/zone3-advance-wetsuit-black-grey-blue",
     "status": "VERIFIED",
     "last_read": "2026-12-27",
-    "out_of_stock": false,
+    "out_of_stock": true,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (244.95 £) · H1: 'Zone3 Advance Wetsuit Black Grey Blue'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (244.95 £) · 'Zone3 Advance Wetsuit Black Grey Blue'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3414,9 +3414,9 @@
     "url": "https://www.deporvillage.co.uk/zone3-agile-wetsuit-black-grey",
     "status": "VERIFIED",
     "last_read": "2026-12-27",
-    "out_of_stock": false,
+    "out_of_stock": true,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (178.95 £) · H1: 'Zone3 Agile wetsuit black grey'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (178.95 £) · 'Zone3 Agile wetsuit black grey'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3521,7 +3521,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (183.99 £) · 'ZONE3 Agile woman long sleeve neoprene w'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (183.99 £) · 'ZONE3 Agile woman long sleeve neoprene w' · [Mínim diari mantingut a 2026-12-27-PM]",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3540,9 +3540,9 @@
     "url": "https://www.deporvillage.co.uk/zone3-agile-wetsuit-black-pink-women",
     "status": "VERIFIED",
     "last_read": "2026-12-27",
-    "out_of_stock": false,
+    "out_of_stock": true,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (181.95 £) · H1: 'Zone3 Agile Wetsuit Black Pink Women'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (181.95 £) · 'Zone3 Agile Wetsuit Black Pink Women'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3639,15 +3639,15 @@
     "code": "WS26MGLISL101",
     "model": "Men's Ascend Sleeveless Wetsuit",
     "pvp": 155,
-    "price": 133.99,
-    "disc_imp": 21.01,
-    "disc_pct": 13.6,
+    "price": 132.49,
+    "disc_imp": 22.51,
+    "disc_pct": 14.5,
     "url": "https://www.tradeinn.com/swiminn/en/zone3-ascend-sleeveless-neoprene-wetsuit/142771415/p?country=uk",
     "status": "VERIFIED",
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (133.99 £) · 'ZONE3 Ascend Sleeveless Neoprene Wetsuit'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (132.49 £) · 'ZONE3 Ascend Sleeveless Neoprene Wetsuit'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -3920,7 +3920,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (152.95 £) · H1: 'Zone3 Active-Flex Wetsuit black orange'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (152.95 £) · 'Zone3 Active-Flex Wetsuit black orange'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -4046,7 +4046,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (161.95 £) · H1: 'Zone3 Active-Flex Wetsuit black orange'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (161.95 £) · 'Zone3 Active-Flex Wetsuit black orange W'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -4169,9 +4169,9 @@
     "url": "https://www.deporvillage.co.uk/zone3-versa-swimrun-wetsuit-black-orange-102335",
     "status": "VERIFIED",
     "last_read": "2026-12-27",
-    "out_of_stock": false,
+    "out_of_stock": true,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (190.95 £) · H1: 'Zone3 Versa Swimrun Wetsuit Black Oran'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (190.95 £) · 'Zone3 Versa Swimrun Wetsuit Black Orange'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -4297,7 +4297,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": true,
     "is_from": false,
-    "evidence": "DOM Principal nextjs-buybox [GBP | Mercat UK] (146.95 £) · H1: 'Zone3 Versa Swimrun Wetsuit Black Oran'",
+    "evidence": "[Zyte] Zyte Product API [GBP | Mercat UK] (146.95 £) · 'Zone3 Versa Swimrun Wetsuit Black Orange'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY",
     "tier": "SHORTLIST"
@@ -4592,8 +4592,8 @@
     "last_read": "",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Revisat (2026-12-27-PM): Error de lectura: Page.goto: Timeout 18000ms exceeded.\nCall log:\n  - navigatin",
-    "freshness": "NONE",
+    "evidence": "Lectura històrica () · [2026-12-27-PM: Safata Opció C (>50%, -92.4%): [Zyte] Zyte Product API [EUR | Mercat ES] (37.70 €) · 'Zone3 Máscara de natación Vision Max Mir']",
+    "freshness": "HISTORICAL_PDP",
     "retention_status": "REVIEW_DEEP_DISCOUNT"
   },
   {
@@ -4676,7 +4676,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "[Zyte] WooCommerce Variations [EUR | Mercat ES] (347.99 €) · H1: '¡FELIZ NAVIDAD! ¡OBTÉN UN 15% DE DESCU' · [Nota cupó: detectat codi promocional 'Z0G15' a la web sense preu final descomptat explícit]",
+    "evidence": "WooCommerce Variations [EUR | Mercat ES] (347.99 €) · H1: '¡FELIZ NAVIDAD! ¡OBTÉN UN 15% DE DESCU'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY"
   },
@@ -4760,7 +4760,7 @@
     "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-12-27) · Revisió avui (2026-12-27-PM): Accés bloquejat i sense resposta vàlida de Zyte API",
+    "evidence": "JSON-LD price [EUR | Mercat ES] (229.68 €) · Producte: 'Zone3 Traje de neopreno ágil para hombre'",
     "freshness": "LIVE_TODAY",
     "retention_status": "LIVE_TODAY"
   },
@@ -4799,12 +4799,12 @@
     "disc_pct": 13.6,
     "url": "https://www.proswimwear.es/product/zone3-women-s-2021-agile-wetsuit/?wmc-currency=EUR",
     "status": "VERIFIED",
-    "last_read": "2026-12-26",
+    "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "Lectura històrica (2026-12-26) · Revisió avui (2026-12-27-AM): Accés bloquejat i sense resposta vàlida de Zyte API",
-    "freshness": "HISTORICAL_PDP",
-    "retention_status": "UNJUSTIFIED_LOSS"
+    "evidence": "WooCommerce Variations [EUR | Mercat ES] (223.87 €) · H1: '¡FELIZ NAVIDAD! ¡OBTÉN UN 15% DE DESCU'",
+    "freshness": "LIVE_TODAY",
+    "retention_status": "LIVE_TODAY"
   },
   {
     "id": "ES-365-WS26MGLISL101",
@@ -4841,12 +4841,12 @@
     "disc_pct": 0.2,
     "url": "https://www.proswimwear.es/product/zone3-mens-ascend-sleeveless-wetsuit-black-grey/?wmc-currency=EUR",
     "status": "VERIFIED",
-    "last_read": "2026-12-26",
+    "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "JSON-LD price [EUR | Mercat ES] (178.58 €) · Producte: 'Zone3 Traje de neopreno sin mangas Ascen' · [Nota cupó: detectat codi promocional 'XMAS15' a la web sense preu final descomptat explícit]",
+    "evidence": "JSON-LD price [EUR | Mercat ES] (178.58 €) · Producte: 'Zone3 Traje de neopreno sin mangas Ascen'",
     "freshness": "LIVE_TODAY",
-    "retention_status": "UNJUSTIFIED_LOSS"
+    "retention_status": "LIVE_TODAY"
   },
   {
     "id": "ES-365-WS26WGLISL101",
@@ -4883,12 +4883,12 @@
     "disc_pct": 0.2,
     "url": "https://www.proswimwear.es/product/zone3-womens-ascend-sleeveless-wetsuit-black-grey/?wmc-currency=EUR",
     "status": "VERIFIED",
-    "last_read": "2026-12-26",
+    "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
     "evidence": "JSON-LD price [EUR | Mercat ES] (178.58 €) · Producte: 'Zone3 Traje de neopreno sin mangas Ascen' · [Nota cupó: detectat codi promocional 'XMAS15' a la web sense preu final descomptat explícit]",
     "freshness": "LIVE_TODAY",
-    "retention_status": "UNJUSTIFIED_LOSS"
+    "retention_status": "LIVE_TODAY"
   },
   {
     "id": "ES-365-WS25MACTF101",
@@ -4904,12 +4904,12 @@
     "disc_pct": 18.8,
     "url": "https://www.365rider.com/natacion/18400-neopreno-zone3-active-flex-negro-naranja.html",
     "status": "VERIFIED",
-    "last_read": "2026-12-26",
+    "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
     "evidence": "JSON-LD price [EUR | Mercat ES] (185.95 €) · Producte: 'Neopreno Zone3 Active Flex Negro Naranja'",
     "freshness": "LIVE_TODAY",
-    "retention_status": "UNJUSTIFIED_LOSS"
+    "retention_status": "LIVE_TODAY"
   },
   {
     "id": "ES-PRO-WS25MACTF101",
@@ -4925,12 +4925,12 @@
     "disc_pct": 13.9,
     "url": "https://www.proswimwear.es/product/zone3-men-s-active-flex-wetsuit-black-orange/?wmc-currency=EUR",
     "status": "VERIFIED",
-    "last_read": "2026-12-26",
+    "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "WooCommerce Variations [EUR | Mercat ES] (197.19 €) · H1: '¡FELIZ NAVIDAD! ¡OBTÉN UN 15% DE DESCU' · [Nota cupó: detectat codi promocional 'XMAS15' a la web sense preu final descomptat explícit]",
+    "evidence": "WooCommerce Variations [EUR | Mercat ES] (197.19 €) · H1: '¡FELIZ NAVIDAD! ¡OBTÉN UN 15% DE DESCU'",
     "freshness": "LIVE_TODAY",
-    "retention_status": "UNJUSTIFIED_LOSS"
+    "retention_status": "LIVE_TODAY"
   },
   {
     "id": "ES-365-WS25WACTF101",
@@ -5009,12 +5009,12 @@
     "disc_pct": 32.8,
     "url": "https://www.proswimwear.es/product/zone3-men-s-swim-run-versa-wetsuit/?wmc-currency=EUR",
     "status": "VERIFIED",
-    "last_read": "2026-12-26",
+    "last_read": "2026-12-27",
     "out_of_stock": false,
     "is_from": false,
-    "evidence": "WooCommerce Variations [EUR | Mercat ES] (173.99 €) · H1: '¡FELIZ NAVIDAD! ¡OBTÉN UN 15% DE DESCU' · [Nota cupó: detectat codi promocional 'XMAS15' a la web sense preu final descomptat explícit]",
+    "evidence": "WooCommerce Variations [EUR | Mercat ES] (173.99 €) · H1: '¡FELIZ NAVIDAD! ¡OBTÉN UN 15% DE DESCU'",
     "freshness": "LIVE_TODAY",
-    "retention_status": "UNJUSTIFIED_LOSS"
+    "retention_status": "LIVE_TODAY"
   },
   {
     "id": "ES-365-WS25WSRV101",
