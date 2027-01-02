@@ -77,7 +77,7 @@ SECONDARY_OPERATORS = {
 
 def is_secondary_operator(country, operator):
     return (country, operator) in SECONDARY_OPERATORS
-MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.4): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
+MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.5): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
 CLEAN_NEW_MIN_RATIO = 0.50             # 1.0 - 0.50
 MIXED_EX_RENTAL_MIN_RATIO = 0.60       # Bloqueig estructural en fitxes amb selector mixt Ex-Rental (p. ex. < £420 a Vanquish-X)
 ZYTE_CONCURRENCY_SEM = None
@@ -317,6 +317,34 @@ DIRECT_CANDIDATE_PROBES = {
         "https://www.deporvillage.com/neopreno-zone3-versa-swimrun-mujer",
         "https://www.deporvillage.com/shorty-neopreno-zone3-versa-swimrun-mujer"
     ],
+    ("ES", "Deporvillage", "WS26MTADV101"): [
+        "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-negro-dorado",
+        "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-negro-verde",
+        "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance",
+        "https://www.deporvillage.com/traje-neopreno-zone3-thermal-advance"
+    ],
+    ("ES", "Deporvillage", "WS26WTADV101"): [
+        "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-mujer",
+        "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-negro-morado-mujer",
+        "https://www.deporvillage.com/traje-neopreno-zone3-thermal-advance-mujer"
+    ],
+    ("UK", "Deporvillage", "WS26MTADV101"): [
+        "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit-black-gold",
+        "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit-black-green",
+        "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit"
+    ],
+    ("UK", "Deporvillage", "WS26WTADV101"): [
+        "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit-black-purple-women",
+        "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit-women"
+    ],
+    ("ES", "Triathlon24", "WS26MTADV101"): [
+        "https://www.triathlon24.nl/zone3-thermal-advance-wetsuit-lange-mouw-heren/",
+        "https://www.triathlon24.nl/zone3-advance-thermal-wetsuit-lange-mouw-heren/"
+    ],
+    ("ES", "Triathlon24", "WS26WTADV101"): [
+        "https://www.triathlon24.nl/zone3-thermal-advance-wetsuit-lange-mouw-dames/",
+        "https://www.triathlon24.nl/zone3-advance-thermal-wetsuit-lange-mouw-dames/"
+    ],
     ("UK", "Deporvillage", "WS21WADV101"): [
         "https://www.deporvillage.co.uk/zone3-advance-wetsuit-black-grey-blue-women",
         "https://www.deporvillage.co.uk/zone3-advance-wetsuit-black-pink-women",
@@ -381,6 +409,8 @@ MODEL_KEYWORDS = {
     "WS24WVIS101": ["vision", "visión"],
     "WS21MADV101": ["advance", "advence", "avanzado", "avanzada"],
     "WS21WADV101": ["advance", "advence", "avanzado", "avanzada"],
+    "WS26MTADV101": ["advance", "advence", "avanzado", "avanzada", "ws26mtadv"],
+    "WS26WTADV101": ["advance", "advence", "avanzado", "avanzada", "ws26wtadv"],
     "WS21MAGI116": ["agile", "ágil", "agil"],
     "WS21WAGI114": ["agile", "ágil", "agil"],
     "WS26MGLISL101": ["ascend", "glide"],
@@ -400,6 +430,8 @@ MODEL_EANS = {
     "WS24WVIS101": "5056305739447",
     "WS21MADV101": "5056305711115",
     "WS21WADV101": "5056305710835",
+    "WS26MTADV101": "5056305753092",
+    "WS26WTADV101": "5056305753016",
     "WS21MAGI116": "5056305711139",
     "WS21WAGI114": "5056305711221",
     "WS26MGLISL101": "5056305752330",
@@ -411,6 +443,23 @@ MODEL_EANS = {
 }
 
 FEMALE_TOKENS = ["women", "woman", "mujer", "dames", "femme", "womens", "ladies", "chica"]
+THERMAL_TOKENS = ["thermal", "térmico", "termico", "térmica", "termica", "thermique", "thermisch", "thermo"]
+
+MODEL_ALL_EANS = {
+    "WS26MTADV101": ('5056305753092', '5056305752934', '5056305752941', '5056305752958', '5056305752965', '5056305752972', '5056305752989', '5056305752996', '5056305753009'),
+    "WS26WTADV101": ('5056305753016', '5056305753023', '5056305753030', '5056305753047', '5056305753054', '5056305753061', '5056305753078', '5056305753085'),
+}
+
+def has_any_model_ean(code, text_low):
+    if not text_low:
+        return False
+    primary = MODEL_EANS.get(code, "")
+    if primary and primary in text_low:
+        return True
+    for e in MODEL_ALL_EANS.get(code, ()):
+        if e in text_low:
+            return True
+    return False
 
 EXPECTED_MARKET_SIGNALS = {
     "ES": {"currency": "EUR", "symbol": "€", "forbidden_symbol": "£", "bad_domains": [".co.uk"]},
@@ -484,8 +533,21 @@ def validate_product_identity(text_to_check, url, code, model_name, require_keyw
     if "deporvillage." in raw_combined and re.search(r"\bglide\b", combined):
         return False, "Model Glide exclòs a Deporvillage (es monitoritza exclusivament Ascend)"
 
-    if any(re.search(r"\b" + re.escape(bad) + r"\b", combined) for bad in ["goggles", "gafas", "gloves", "guantes", "socks", "calcetines", "escarpines", "buoy", "boya", "boyas", "cap", "caps", "gorro", "gorra", "trisuit", "tritraje", "mono", "bañador", "banador", "chaleco", "vest", "camiseta", "top", "culotte", "malla", "pantalon", "pantalón", "short", "shorts", "kneeskin", "jammer", "parka", "jacket", "pants", "backpack", "bag", "mochila", "thermal", "térmico", "termico", "breaststroke", "aspect", "evolution", "kona-target", "swim skin", "swimskin", "robe"]):
-        return False, "Accessori, mono, top o variant diferent (Mono/Bañador/Top/Short/Thermal) exclosa"
+    is_thermal_model = ("TADV" in code)
+    has_thermal_in_text = any(re.search(r"\b" + re.escape(t) + r"\b", norm_text) for t in THERMAL_TOKENS) or ("tadv" in raw_text)
+    has_thermal_anywhere = any(re.search(r"\b" + re.escape(t) + r"\b", combined) for t in THERMAL_TOKENS) or ("tadv" in raw_combined)
+    if is_thermal_model:
+        if require_keyword_in_text and raw_text.strip():
+            if not (has_thermal_in_text or code.lower() in raw_text):
+                return False, f"El model és Thermal Advance però el títol/H1 ('{text_to_check[:45]}') no indica Thermal/Térmico"
+        elif not (has_thermal_anywhere or code.lower() in raw_combined):
+            return False, "El model és Thermal Advance però la fitxa és l'Advance estàndard (sense Thermal/Térmico)"
+    else:
+        if has_thermal_anywhere:
+            return False, "Variant Thermal/Térmico exclosa per a aquest model estàndard"
+
+    if any(re.search(r"\b" + re.escape(bad) + r"\b", combined) for bad in ["goggles", "gafas", "gloves", "guantes", "socks", "calcetines", "escarpines", "buoy", "boya", "boyas", "cap", "caps", "gorro", "gorra", "trisuit", "tritraje", "mono", "bañador", "banador", "costume", "swimsuit", "chaleco", "vest", "camiseta", "top", "culotte", "malla", "pantalon", "pantalón", "short", "shorts", "kneeskin", "jammer", "parka", "jacket", "pants", "backpack", "bag", "mochila", "breaststroke", "aspect", "evolution", "kona-target", "swim skin", "swimskin", "robe"]):
+        return False, "Accessori, banyador, mono, top o variant diferent (Costume/Mono/Bañador/Top/Short) exclosa"
 
     if re.search(r"\b(?:201[5-9]|2020)\b", combined):
         return False, "Model de temporada antiga (2015-2020) exclòs"
@@ -698,7 +760,7 @@ def extract_nextjs_candidates_for_row(page_info, row):
                         has_instock = True
 
                 # Only mark as exact target product if THIS node (not root pageProps!) matches SKU/EAN, OR matches url_slug alongside a product/sku/name field, OR is a direct variant/price child of a verified product node
-                has_own_sku_match = (code.lower() in local_low) or (ean and ean in local_low)
+                has_own_sku_match = (code.lower() in local_low) or has_any_model_ean(code, local_low)
                 has_own_slug_match = (
                     url_slug and len(url_slug) >= 12
                     and any(url_slug in ou for ou in own_urls)
@@ -1217,10 +1279,13 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
         if has_broken:
             return (0, 0, op_key[0], op_key[1])
         is_sec = is_secondary_operator(op_key[0], op_key[1])
+        has_brand_new_sku = any("Auto-Audit completat" not in str(r.get("evidence") or "") and not r.get("url") for r in op_rows)
         mapped_cnt = mapped_count_by_op.get(op_key, 0)
+        if not is_sec and has_brand_new_sku:
+            return (1, len(op_rows), op_key[0], op_key[1])
         if is_sec or mapped_cnt < 5:
-            return (1, mapped_cnt, op_key[0], op_key[1])
-        return (2, len(op_rows), op_key[0], op_key[1])
+            return (2, mapped_cnt, op_key[0], op_key[1])
+        return (3, len(op_rows), op_key[0], op_key[1])
 
     es_groups = sorted([(k, v) for k, v in missing_by_op.items() if k[0] == "ES"], key=_op_discovery_priority)
     uk_groups = sorted([(k, v) for k, v in missing_by_op.items() if k[0] == "UK"], key=_op_discovery_priority)
@@ -1295,11 +1360,24 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                 code = row["code"]
                 model_name = row["model"]
                 ean = MODEL_EANS.get(code, "")
-                kw_main = (MODEL_KEYWORDS.get(code) or [""])[0]
+                kw_main = "thermal+advance" if "TADV" in code else quote_plus((MODEL_KEYWORDS.get(code) or [""])[0])
+                kw_pct = kw_main.replace("+", "%20")
                 is_w = ("W" in code[4:6] or "women" in model_name.lower())
                 gender_en = "women" if is_w else "men"
                 gender_es = "mujer" if is_w else "hombre"
                 op_search_templates = {
+                    ("ES", "Trade Inn"): [
+                        f"https://www.tradeinn.com/swiminn/es/s?q=zone3+{kw_main}",
+                        f"https://www.tradeinn.com/swiminn/es/s?q={code}"
+                    ],
+                    ("UK", "Trade Inn"): [
+                        f"https://www.tradeinn.com/swiminn/en/s?q=zone3+{kw_main}",
+                        f"https://www.tradeinn.com/swiminn/en/s?q={code}"
+                    ],
+                    ("UK", "My Triathlon"): [
+                        f"https://mytriathlon.co.uk/search.php?search_query=zone3+{kw_main}",
+                        f"https://mytriathlon.co.uk/search.php?search_query={code}"
+                    ],
                     ("ES", "Alltricks"): [
                         f"https://www.alltricks.es/s?k=zone3+{kw_main}+{gender_es}",
                         f"https://www.alltricks.es/s?k=zone3+{kw_main}"
@@ -1310,7 +1388,7 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                     ],
                     ("UK", "Wetsuit Outlet"): [
                         f"https://www.wetsuitoutlet.co.uk/search?q=zone3+{kw_main}+{gender_en}",
-                        f"https://www.wetsuitoutlet.co.uk/search?q={code[:8]}"
+                        f"https://www.wetsuitoutlet.co.uk/search?q={code[:9] if 'TADV' in code else code[:8]}"
                     ],
                     ("ES", "Sportano"): [
                         f"https://sportano.com/en/search?q={code}",
@@ -1334,7 +1412,8 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                         f"https://www.sigmasports.com/search?q=zone3+{kw_main}&sort=price-high-low"
                     ],
                     ("UK", "Sportshoes"): [
-                        f"https://www.sportsshoes.com/products/?q=zone3%20{kw_main}"
+                        f"https://www.sportsshoes.com/products/?q=zone3%20{kw_pct}",
+                        *(["https://www.sportsshoes.com/products/?q=zone3%20advance%20thermal"] if "TADV" in code else [])
                     ],
                     ("ES", "365Rider"): [
                         f"https://www.365rider.com/busqueda?controller=search&s={code}",
@@ -1404,7 +1483,8 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                         break
                     kws = MODEL_KEYWORDS.get(code, [])
                     comb_low = f"{link['text']} {href}".lower()
-                    if kws and any(k in comb_low for k in kws) and href not in partial_candidates:
+                    thermal_ok_for_partial = (any(t in comb_low for t in THERMAL_TOKENS) or "tadv" in comb_low) if ("TADV" in code) else (not any(t in comb_low for t in THERMAL_TOKENS))
+                    if kws and thermal_ok_for_partial and any(k in comb_low for k in kws) and href not in partial_candidates:
                         partial_candidates.append(href)
 
                 if not found_url and partial_candidates:
@@ -1536,7 +1616,7 @@ def evaluate_page_info_candidates(page_info, row, source_prefix=""):
         return None, False, "IDENTITY_MISMATCH", id_msg
 
     ean = MODEL_EANS.get(code, "")
-    has_exact_sku = (code.lower() in f"{title_h1} {url} {body_low}".lower()) or (ean and ean in body_low)
+    has_exact_sku = (code.lower() in f"{title_h1} {url} {body_low}".lower()) or has_any_model_ean(code, body_low)
     # Opció C (v11.1): Doble banda + bloqueig estructural d'Ex-Rental + Safata REVIEW_DEEP_DISCOUNT (>65%)
     has_ex_rental_opt = bool(page_info.get("hasExRentalOption", False))
     is_mixed_ex_rental_pdp = has_ex_rental_opt or (country == "UK" and operator == "My Triathlon" and code in ("WS22MVAN101", "WS22WVAN101"))
@@ -1648,7 +1728,7 @@ def evaluate_page_info_candidates(page_info, row, source_prefix=""):
 
                     # Strict per-node identity check so bottom JSON-LD works on Next.js while related-product JSON-LD never leaks
                     node_sig_low = f"{prod_name} {prod_sku} {prod_url}".lower()
-                    exact_sku_in_ld = (code.lower() in node_sig_low) or (ean and ean in node_sig_low)
+                    exact_sku_in_ld = (code.lower() in node_sig_low) or has_any_model_ean(code, node_sig_low)
                     if is_tail_ld and not (prod_name or prod_sku or prod_url):
                         continue
                     if not exact_sku_in_ld:
@@ -2250,7 +2330,7 @@ def enforce_history_hygiene(history):
             continue
         if h.get("operator") == "Deporvillage" and h.get("code") in ("WS26MGLISL101", "WS26WGLISL101"):
             h["audit_status"] = "QUARANTINED_EXCLUDED_MODEL"
-            h["quarantine_reason"] = "Exclòs permanentment (v13.4): Deporvillage no comercialitza el model Ascend."
+            h["quarantine_reason"] = "Exclòs permanentment (v13.5): Deporvillage no comercialitza el model Ascend."
             continue
         if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
             h["audit_status"] = "QUARANTINED_EX_RENTAL"
@@ -2686,7 +2766,7 @@ async def main():
     domain_blocks = {}
     CIRCUIT_BREAKER_LIMIT = 1 if ZYTE_API_KEY else 2
 
-    print(f"Starting Zone3 RetentionGuard v13.4 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
+    print(f"Starting Zone3 RetentionGuard v13.5 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
