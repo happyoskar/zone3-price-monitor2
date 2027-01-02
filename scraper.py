@@ -29,8 +29,8 @@ except ImportError:
 ZYTE_API_KEY = os.environ.get("ZYTE_API_KEY", "").strip()
 START_MONOTONIC = time.monotonic()
 PHASE2_START_MONOTONIC = None
-PHASE2_BUDGET_SEC = 720       # 12-minute dedicated budget for 100% automatic Phase 2 Auto-Discovery
-MAX_TOTAL_RUNTIME_SEC = 1920  # 32-minute global safety cap (guarantees total GitHub Actions job finishes in ~34 min)
+PHASE2_BUDGET_SEC = 780       # 13-minute dedicated budget strictly for Phase 2 URL Auto-Discovery (reset to None before P2 price verification)
+MAX_TOTAL_RUNTIME_SEC = 2100  # 35-minute global safety cap (reserves 4 full minutes after discovery for immediate P2 price verification)
 MIN_VISIBLE_DATE = "2026-11-17"  # Pre-17/11 imported records remain archived in history.json but are hidden from UI/compact series
 
 PERMANENT_EXCLUSIONS = {
@@ -77,7 +77,7 @@ SECONDARY_OPERATORS = {
 
 def is_secondary_operator(country, operator):
     return (country, operator) in SECONDARY_OPERATORS
-MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.5): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
+MAX_CLEAN_NEW_DISC_PCT = 50.0          # Opció C (v13.6): fins al 50.0% automàtic; tot descompte >50.0% va a Safata de Revisió
 CLEAN_NEW_MIN_RATIO = 0.50             # 1.0 - 0.50
 MIXED_EX_RENTAL_MIN_RATIO = 0.60       # Bloqueig estructural en fitxes amb selector mixt Ex-Rental (p. ex. < £420 a Vanquish-X)
 ZYTE_CONCURRENCY_SEM = None
@@ -114,9 +114,10 @@ def is_valid_deporvillage_wetsuit_pdp(url, country):
         return "deporvillage.co.uk/" in u_low and "zone3" in u_low and any(w in u_low for w in ("wetsuit", "swimrun", "shorty"))
     return True
 
-def is_time_budget_exceeded(margin_sec=0):
+def is_time_budget_exceeded(margin_sec=0, global_margin_sec=None):
     now_m = time.monotonic()
-    if (now_m - START_MONOTONIC) >= (MAX_TOTAL_RUNTIME_SEC - margin_sec):
+    g_margin = margin_sec if global_margin_sec is None else global_margin_sec
+    if (now_m - START_MONOTONIC) >= (MAX_TOTAL_RUNTIME_SEC - g_margin):
         return True
     if PHASE2_START_MONOTONIC is not None and (now_m - PHASE2_START_MONOTONIC) >= (PHASE2_BUDGET_SEC - margin_sec):
         return True
@@ -321,11 +322,13 @@ DIRECT_CANDIDATE_PROBES = {
         "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-negro-dorado",
         "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-negro-verde",
         "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance",
-        "https://www.deporvillage.com/traje-neopreno-zone3-thermal-advance"
+        "https://www.deporvillage.com/traje-neopreno-zone3-thermal-advance",
+        "https://www.deporvillage.com/traje-de-neopreno-zone3-advance-thermal"
     ],
     ("ES", "Deporvillage", "WS26WTADV101"): [
         "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-mujer",
         "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-negro-morado-mujer",
+        "https://www.deporvillage.com/traje-de-neopreno-zone3-thermal-advance-negro-dorado-mujer",
         "https://www.deporvillage.com/traje-neopreno-zone3-thermal-advance-mujer"
     ],
     ("UK", "Deporvillage", "WS26MTADV101"): [
@@ -335,15 +338,18 @@ DIRECT_CANDIDATE_PROBES = {
     ],
     ("UK", "Deporvillage", "WS26WTADV101"): [
         "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit-black-purple-women",
+        "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit-black-gold-women",
         "https://www.deporvillage.co.uk/zone3-thermal-advance-wetsuit-women"
     ],
     ("ES", "Triathlon24", "WS26MTADV101"): [
         "https://www.triathlon24.nl/zone3-thermal-advance-wetsuit-lange-mouw-heren/",
-        "https://www.triathlon24.nl/zone3-advance-thermal-wetsuit-lange-mouw-heren/"
+        "https://www.triathlon24.nl/zone3-advance-thermal-wetsuit-lange-mouw-heren/",
+        "https://www.triathlon24.nl/zone3-thermal-advance-wetsuit-heren/"
     ],
     ("ES", "Triathlon24", "WS26WTADV101"): [
         "https://www.triathlon24.nl/zone3-thermal-advance-wetsuit-lange-mouw-dames/",
-        "https://www.triathlon24.nl/zone3-advance-thermal-wetsuit-lange-mouw-dames/"
+        "https://www.triathlon24.nl/zone3-advance-thermal-wetsuit-lange-mouw-dames/",
+        "https://www.triathlon24.nl/zone3-thermal-advance-wetsuit-dames/"
     ],
     ("UK", "Deporvillage", "WS21WADV101"): [
         "https://www.deporvillage.co.uk/zone3-advance-wetsuit-black-grey-blue-women",
@@ -442,7 +448,7 @@ MODEL_EANS = {
     "WS25WSRV101": "5056305746940"
 }
 
-FEMALE_TOKENS = ["women", "woman", "mujer", "dames", "femme", "womens", "ladies", "chica"]
+FEMALE_TOKENS = ["women", "woman", "mujer", "dames", "damen", "femme", "femmes", "womens", "ladies", "chica", "female", "donna", "damski", "kobiety"]
 THERMAL_TOKENS = ["thermal", "térmico", "termico", "térmica", "termica", "thermique", "thermisch", "thermo"]
 
 MODEL_ALL_EANS = {
@@ -1071,7 +1077,7 @@ def parse_html_fast_stdlib(html_str, base_url, zprod=None):
 
         # Also extract PDP URLs embedded in JSON-LD ItemList or hydration state (Alltricks /P-, Wetsuit Outlet -p-, Sportano /p/, Sigma /item/, Sportshoes /product/)
         for m_json_u in re.finditer(
-            r'["\']((?:https?:\\?/\\?/[^"\']*?|\\?/(?:es-es/|en-es/|es/)?)(?:F-\d+-[^"\']*?/P-\d+-[^"\']+|[^"\']*?-p-\d+\.html|\d+-[^"\']*zone3[^"\']*\.html|products/[^"\']*zone3[^"\']+|product/[^"\']*zone3[^"\']+|p/\d+/[^"\']+|item/Zone3/[^"\']+|product/zne\d+/[^"\']+|traje-(?:de-)?neopreno-zone3-[^"\']+|zone3-[^"\']+))["\']',
+            r'["\']((?:https?:\\?/\\?/[^"\']*?|\\?/(?:es-es/|en-es/|es/)?)(?:F-\d+-[^"\']*?/P-\d+-[^"\']+|[^"\']*?-p-\d+\.html|\d+-[^"\']*zone3[^"\']*\.html|productos/\d+|swiminn/[^"\']*zone3[^"\']*/\d+/p|products/[^"\']*zone3[^"\']+|product/[^"\']*zone3[^"\']+|p/\d+/[^"\']+|item/Zone3/[^"\']+|product/zne\d+/[^"\']+|traje-(?:de-)?neopreno-zone3-[^"\']+|zone3-[^"\']+))["\']',
             html_str,
             flags=re.I
         ):
@@ -1294,7 +1300,7 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
 
     async def _discover_country_lane(lane_groups, page):
         for (country, operator), rows in lane_groups:
-            if is_time_budget_exceeded(margin_sec=45):
+            if is_time_budget_exceeded(margin_sec=45, global_margin_sec=240):
                 print(f"[Time Budget] Stopping Auto-Discovery cleanly before ({country}, {operator}) to guarantee commit.")
                 break
             op_disc_start = time.monotonic()
@@ -1313,7 +1319,7 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                 await prefetch_zyte_batch(page, all_probes, country)
 
             for row in list(rows):
-                if is_time_budget_exceeded(margin_sec=45):
+                if is_time_budget_exceeded(margin_sec=45, global_margin_sec=240):
                     break
                 probe_urls = DIRECT_CANDIDATE_PROBES.get((country, operator, row["code"]), [])
                 for p_url in probe_urls:
@@ -1321,25 +1327,31 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                         continue
                     try:
                         page_title_h1 = ""
+                        final_probe_url = p_url
                         if not dom_is_blocked:
                             await throttled_domain_guard(p_url)
                             resp = await page.goto(p_url, wait_until="domcontentloaded", timeout=10000)
                             if resp and resp.status == 200:
                                 if is_generic_category_url(page.url):
                                     continue
+                                if is_operator_pdp_url(page.url, expected_dom):
+                                    final_probe_url = page.url.split("#")[0]
                                 await page.wait_for_timeout(800)
                                 page_title_h1 = await page.evaluate("() => (document.title || '') + ' | ' + Array.from(document.querySelectorAll('h1')).map(e => e.innerText).join(' ')")
                         if (not page_title_h1 or "moment" in page_title_h1.lower()) and ZYTE_API_KEY:
                             dom_is_blocked = True
                             zinfo = await fetch_via_zyte(page, p_url, country)
                             if zinfo:
-                                if zinfo.get("canonicalUrl") and is_generic_category_url(zinfo["canonicalUrl"]):
+                                can_z = (zinfo.get("canonicalUrl") or "").strip()
+                                if can_z and is_generic_category_url(can_z):
                                     continue
+                                if can_z and is_operator_pdp_url(can_z, expected_dom):
+                                    final_probe_url = can_z.split("#")[0]
                                 page_title_h1 = f"{zinfo.get('title', '')} | {zinfo.get('h1', '')}"
                         if page_title_h1:
-                            id_ok, _ = validate_product_identity(page_title_h1, p_url, row["code"], row["model"], require_keyword_in_text=True)
+                            id_ok, _ = validate_product_identity(page_title_h1, final_probe_url, row["code"], row["model"], require_keyword_in_text=True)
                             if id_ok:
-                                row["url"] = p_url
+                                row["url"] = final_probe_url
                                 row["_rediscovered_today"] = True
                                 row["status"] = "PENDING_URL"
                                 row["evidence"] = f"Auto-Discovery Probe ({today_str}): Fitxa PDP verificada a {operator} ({country})"
@@ -1349,102 +1361,115 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                     except Exception:
                         continue
 
-            if not rows or is_time_budget_exceeded(margin_sec=45):
+            if not rows or is_time_budget_exceeded(margin_sec=45, global_margin_sec=240):
                 continue
 
-            # 1. Build deduplicated list of catalog + targeted internal search URLs for missing models
-            op_discovery_urls = list(cat_urls)
-            for row in rows:
-                if f"Auto-Audit completat ({today_str})" in str(row.get("evidence") or "") and row.get("id") not in broken_row_ids:
+            # 1. Build prioritized list of targeted internal search URLs FIRST (putting brand-new / TADV models at the very top!),
+            #    followed by brand catalog fallback URLs (`cat_urls`) so targeted queries are never starved by per_op_cap!
+            priority_search_urls = []
+            ordered_rows_for_search = sorted(
+                rows,
+                key=lambda r: (0 if "TADV" in r.get("code", "") else 1, 0 if "Auto-Audit completat" not in str(r.get("evidence") or "") else 1)
+            )
+            for row in ordered_rows_for_search:
+                if f"Auto-Audit completat ({today_str})" in str(row.get("evidence") or "") and row.get("id") not in broken_row_ids and "TADV" not in row.get("code", ""):
                     continue
                 code = row["code"]
                 model_name = row["model"]
                 ean = MODEL_EANS.get(code, "")
-                kw_main = "thermal+advance" if "TADV" in code else quote_plus((MODEL_KEYWORDS.get(code) or [""])[0])
-                kw_pct = kw_main.replace("+", "%20")
+                is_tadv = ("TADV" in code)
+                kw_variants = ["thermal+advance", "advance+thermal"] if is_tadv else [quote_plus((MODEL_KEYWORDS.get(code) or [""])[0])]
                 is_w = ("W" in code[4:6] or "women" in model_name.lower())
                 gender_en = "women" if is_w else "men"
                 gender_es = "mujer" if is_w else "hombre"
-                op_search_templates = {
-                    ("ES", "Trade Inn"): [
-                        f"https://www.tradeinn.com/swiminn/es/s?q=zone3+{kw_main}",
-                        f"https://www.tradeinn.com/swiminn/es/s?q={code}"
-                    ],
-                    ("UK", "Trade Inn"): [
-                        f"https://www.tradeinn.com/swiminn/en/s?q=zone3+{kw_main}",
-                        f"https://www.tradeinn.com/swiminn/en/s?q={code}"
-                    ],
-                    ("UK", "My Triathlon"): [
-                        f"https://mytriathlon.co.uk/search.php?search_query=zone3+{kw_main}",
-                        f"https://mytriathlon.co.uk/search.php?search_query={code}"
-                    ],
-                    ("ES", "Alltricks"): [
-                        f"https://www.alltricks.es/s?k=zone3+{kw_main}+{gender_es}",
-                        f"https://www.alltricks.es/s?k=zone3+{kw_main}"
-                    ],
-                    ("ES", "Wetsuit Outlet"): [
-                        f"https://www.wetsuitoutlet.es/es-es/search?q=zone3+{kw_main}",
-                        f"https://www.wetsuitoutlet.es/en-es/search?q=zone3+{kw_main}+{gender_en}"
-                    ],
-                    ("UK", "Wetsuit Outlet"): [
-                        f"https://www.wetsuitoutlet.co.uk/search?q=zone3+{kw_main}+{gender_en}",
-                        f"https://www.wetsuitoutlet.co.uk/search?q={code[:9] if 'TADV' in code else code[:8]}"
-                    ],
-                    ("ES", "Sportano"): [
-                        f"https://sportano.com/en/search?q={code}",
-                        f"https://sportano.com/en/search?q=zone3+{kw_main}+{gender_en}"
-                    ],
-                    ("ES", "Deporvillage"): [
-                        f"https://www.deporvillage.com/catalogsearch/result/?q=zone3+{kw_main}",
-                        f"https://www.deporvillage.com/catalogsearch/result/?q={ean}"
-                    ],
-                    ("UK", "Deporvillage"): [
-                        f"https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+{kw_main}",
-                        f"https://www.deporvillage.co.uk/catalogsearch/result/?q={ean}"
-                    ],
-                    ("ES", "Bike 24"): [
-                        f"https://www.bike24.es/buscar?searchTerm=zone3+{kw_main}"
-                    ],
-                    ("ES", "Triathlon24"): [
-                        f"https://www.triathlon24.nl/search/zone3+{kw_main}/"
-                    ],
-                    ("UK", "Sigma"): [
-                        f"https://www.sigmasports.com/search?q=zone3+{kw_main}&sort=price-high-low"
-                    ],
-                    ("UK", "Sportshoes"): [
-                        f"https://www.sportsshoes.com/products/?q=zone3%20{kw_pct}",
-                        *(["https://www.sportsshoes.com/products/?q=zone3%20advance%20thermal"] if "TADV" in code else [])
-                    ],
-                    ("ES", "365Rider"): [
-                        f"https://www.365rider.com/busqueda?controller=search&s={code}",
-                        f"https://www.365rider.com/busqueda?controller=search&s={ean}",
-                        f"https://www.365rider.com/busqueda?controller=search&s=neopreno+zone3+{kw_main}+{gender_es}",
-                        f"https://www.365rider.com/busqueda?controller=search&s=zone3+{kw_main}",
-                        f"https://www.365rider.com/jolisearch?s={code}"
-                    ],
-                    ("ES", "ProSwimwear"): [
-                        f"https://www.proswimwear.es/?s=zone3+{kw_main}&post_type=product",
-                        f"https://www.proswimwear.es/?s={code}&post_type=product"
-                    ],
-                    ("UK", "Start Fitness"): [
-                        f"https://startfitness.co.uk/search?q=zone3+{kw_main}+{gender_en}&type=product",
-                        f"https://startfitness.co.uk/search?q=zone3+{kw_main}&type=product"
-                    ],
-                    ("UK", "ProSwimwear"): [
-                        f"https://www.proswimwear.co.uk/?s=zone3+{kw_main}&post_type=product",
-                        f"https://www.proswimwear.co.uk/?s={code}&post_type=product"
-                    ]
-                }
-                for s_u in op_search_templates.get((country, operator), []):
-                    if s_u not in op_discovery_urls:
-                        op_discovery_urls.append(s_u)
+                for kw_main in kw_variants:
+                    kw_pct = kw_main.replace("+", "%20")
+                    op_search_templates = {
+                        ("ES", "Trade Inn"): [
+                            f"https://www.tradeinn.com/swiminn/es/s?q=zone3+{kw_main}",
+                            f"https://www.tradeinn.com/swiminn/es/s?q={code}"
+                        ],
+                        ("UK", "Trade Inn"): [
+                            f"https://www.tradeinn.com/swiminn/en/s?q=zone3+{kw_main}",
+                            f"https://www.tradeinn.com/swiminn/en/s?q={code}"
+                        ],
+                        ("UK", "My Triathlon"): [
+                            f"https://mytriathlon.co.uk/search.php?search_query=zone3+{kw_main}",
+                            f"https://mytriathlon.co.uk/search.php?search_query={code}"
+                        ],
+                        ("ES", "Alltricks"): [
+                            f"https://www.alltricks.es/s?k=zone3+{kw_main}",
+                            f"https://www.alltricks.es/s?k=zone3+{kw_main}+{gender_es}"
+                        ],
+                        ("ES", "Wetsuit Outlet"): [
+                            f"https://www.wetsuitoutlet.es/en-es/search?q=zone3+{kw_main}",
+                            f"https://www.wetsuitoutlet.es/es-es/search?q=zone3+{kw_main}",
+                            f"https://www.wetsuitoutlet.es/en-es/search?q=zone3+{kw_main}+{gender_en}"
+                        ],
+                        ("UK", "Wetsuit Outlet"): [
+                            f"https://www.wetsuitoutlet.co.uk/search?q=zone3+{kw_main}",
+                            f"https://www.wetsuitoutlet.co.uk/search?q=zone3+{kw_main}+{gender_en}",
+                            f"https://www.wetsuitoutlet.co.uk/search?q={code[:9] if is_tadv else code[:8]}"
+                        ],
+                        ("ES", "Sportano"): [
+                            f"https://sportano.com/en/search?q={code}",
+                            f"https://sportano.com/en/search?q=zone3+{kw_main}"
+                        ],
+                        ("ES", "Deporvillage"): [
+                            f"https://www.deporvillage.com/catalogsearch/result/?q=zone3+{kw_main}",
+                            f"https://www.deporvillage.com/catalogsearch/result/?q={ean}"
+                        ],
+                        ("UK", "Deporvillage"): [
+                            f"https://www.deporvillage.co.uk/catalogsearch/result/?q=zone3+{kw_main}",
+                            f"https://www.deporvillage.co.uk/catalogsearch/result/?q={ean}"
+                        ],
+                        ("ES", "Bike 24"): [
+                            f"https://www.bike24.es/buscar?searchTerm=zone3+{kw_main}",
+                            f"https://www.bike24.es/buscar?searchTerm={code}"
+                        ],
+                        ("ES", "Triathlon24"): [
+                            f"https://www.triathlon24.nl/search/zone3+{kw_main}/"
+                        ],
+                        ("UK", "Sigma"): [
+                            f"https://www.sigmasports.com/search?q=zone3+{kw_main}&sort=price-high-low"
+                        ],
+                        ("UK", "Sportshoes"): [
+                            f"https://www.sportsshoes.com/products/?q=zone3%20{kw_pct}"
+                        ],
+                        ("ES", "365Rider"): [
+                            f"https://www.365rider.com/busqueda?controller=search&s={code}",
+                            f"https://www.365rider.com/busqueda?controller=search&s={ean}",
+                            f"https://www.365rider.com/busqueda?controller=search&s=zone3+{kw_main}",
+                            f"https://www.365rider.com/jolisearch?s={code}"
+                        ],
+                        ("ES", "ProSwimwear"): [
+                            f"https://www.proswimwear.es/?s=zone3+{kw_main}&post_type=product",
+                            f"https://www.proswimwear.es/?s={code}&post_type=product"
+                        ],
+                        ("UK", "Start Fitness"): [
+                            f"https://startfitness.co.uk/collections/zone3/products.json?limit=250",
+                            f"https://startfitness.co.uk/search?q=zone3+{kw_main}&type=product"
+                        ],
+                        ("UK", "ProSwimwear"): [
+                            f"https://www.proswimwear.co.uk/?s=zone3+{kw_main}&post_type=product",
+                            f"https://www.proswimwear.co.uk/?s={code}&post_type=product"
+                        ]
+                    }
+                    for s_u in op_search_templates.get((country, operator), []):
+                        if s_u not in priority_search_urls:
+                            priority_search_urls.append(s_u)
+
+            op_discovery_urls = list(priority_search_urls)
+            for c_u in cat_urls:
+                if c_u not in op_discovery_urls:
+                    op_discovery_urls.append(c_u)
 
             if dom_is_blocked and ZYTE_API_KEY:
                 await prefetch_zyte_batch(page, op_discovery_urls, country, is_pdp=False)
 
             exhausted_all_urls = True
             for d_url in op_discovery_urls:
-                if is_time_budget_exceeded(margin_sec=45) or (time.monotonic() - op_disc_start) > per_op_cap:
+                if is_time_budget_exceeded(margin_sec=45, global_margin_sec=230) or (time.monotonic() - op_disc_start) > per_op_cap:
                     exhausted_all_urls = False
                     break
                 d_links, used_zyte = await fetch_discovery_links(page, d_url, country, expected_dom, force_zyte=dom_is_blocked)
@@ -1456,7 +1481,7 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
             inspected_candidates = {}
             exhausted_all_rows = True
             for row in rows:
-                if is_time_budget_exceeded(margin_sec=35) or (time.monotonic() - op_disc_start) > (per_op_cap + 35):
+                if is_time_budget_exceeded(margin_sec=35, global_margin_sec=210) or (time.monotonic() - op_disc_start) > (per_op_cap + 35):
                     exhausted_all_rows = False
                     break
                 code = row["code"]
@@ -1547,7 +1572,7 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
         if r.get("operator") == "ProSwimwear":
             pro_by_code.setdefault(r["code"], {})[r["country"]] = r
     for code_k, pair in pro_by_code.items():
-        if is_time_budget_exceeded(margin_sec=40):
+        if is_time_budget_exceeded(margin_sec=40, global_margin_sec=200):
             break
         r_uk = pair.get("UK")
         r_es = pair.get("ES")
@@ -1575,6 +1600,7 @@ async def discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_bl
                     r_uk["evidence"] = f"Auto-Discovery Twin Bridge ({today_str}): Fitxa bessona sincronitzada des de ProSwimwear ES"
                     discovered_counter["count"] += 1
 
+    PHASE2_START_MONOTONIC = None
     return discovered_counter["count"]
 
 def evaluate_page_info_candidates(page_info, row, source_prefix=""):
@@ -2330,7 +2356,7 @@ def enforce_history_hygiene(history):
             continue
         if h.get("operator") == "Deporvillage" and h.get("code") in ("WS26MGLISL101", "WS26WGLISL101"):
             h["audit_status"] = "QUARANTINED_EXCLUDED_MODEL"
-            h["quarantine_reason"] = "Exclòs permanentment (v13.5): Deporvillage no comercialitza el model Ascend."
+            h["quarantine_reason"] = "Exclòs permanentment (v13.6): Deporvillage no comercialitza el model Ascend."
             continue
         if is_ex_rental_anomaly(h.get("country"), h.get("operator"), h.get("code"), p_val, h.get("pvp")):
             h["audit_status"] = "QUARANTINED_EX_RENTAL"
@@ -2766,7 +2792,7 @@ async def main():
     domain_blocks = {}
     CIRCUIT_BREAKER_LIMIT = 1 if ZYTE_API_KEY else 2
 
-    print(f"Starting Zone3 RetentionGuard v13.5 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
+    print(f"Starting Zone3 RetentionGuard v13.6 (Dual-Lane ES||UK + Sostre <=50% Verificat) ({now_iso}) | Opció C (<=50% Automàtic, >50% Safata Revisió) | Baseline T-1 ({prev_scan_date}): {len(t_minus_1_keys)} lectures | Zyte: {'ENABLED' if ZYTE_API_KEY else 'PLAYWRIGHT_ONLY'}")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
@@ -2959,14 +2985,21 @@ async def main():
         save_all_state(tracking, history)
 
         # PHASE 2: Dual-Lane 100% Automatic Discovery + Dual-Lane Immediate Price Verification
-        discovered_count = await discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_blocks=domain_blocks, broken_row_ids=broken_row_ids)
-        if discovered_count > 0:
-            new_p2_rows = [
-                r for r in tracking
-                if r.get("id") not in PERMANENT_EXCLUSIONS
-                and (r.get("_rediscovered_today") or (r.get("status") == "PENDING_URL" and f"({today_str})" in str(r.get("evidence", ""))))
-                and r.get("url")
-            ]
+        global PHASE2_START_MONOTONIC
+        try:
+            discovered_count = await discover_missing_pdps(page_es, page_uk, tracking, today_str, domain_blocks=domain_blocks, broken_row_ids=broken_row_ids)
+        finally:
+            PHASE2_START_MONOTONIC = None
+
+        new_p2_rows = [
+            r for r in tracking
+            if r.get("id") not in PERMANENT_EXCLUSIONS
+            and (r.get("_rediscovered_today") or r.get("status") == "PENDING_URL")
+            and r.get("url")
+            and not is_generic_category_url(r.get("url", ""))
+        ]
+        if new_p2_rows:
+            print(f"[PHASE 2 VERIFY] Verifying prices immediately for {len(new_p2_rows)} discovered/pending PDPs (discovered={discovered_count})...")
 
             async def _verify_p2_lane(lane_p2, page):
                 for row in lane_p2:
